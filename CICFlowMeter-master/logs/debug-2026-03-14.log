@@ -1,0 +1,205 @@
+2026-03-14 11:07:18 INFO  cic.cs.unb.ca.ifm.Cmd    The pcap file or folder does not exist! -> C:/project
+2026-03-14 16:00:20 INFO  cic.cs.unb.ca.ifm.Cmd    You select: C:/project_offline/pcap_input
+2026-03-14 16:00:20 INFO  cic.cs.unb.ca.ifm.Cmd    Out folder: C:/project_offline/flow_output
+2026-03-14 16:00:21 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-03-14 16:00:21 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-03-14 16:00:21 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 102 flow
+2026-03-14 16:00:21 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 104 flow
+2026-03-14 16:00:21 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    Invalid [0,48,48) range.
+JMemory: JMemory@1d4137493a2class org.jnetpcap.protocol.network.Ip4: size=20 bytes
+JMemory: owner=nio.JMemoryPool$Block.class(size=32768/offset=30418)
+********************************************************************************
+0000:*cc 47 40 e2  1c a3 b6 4d  44 55 28 b7  08 06 00 01    .G@....MDU(.....
+0010: 08 00 06 04  00 01 b6 4d  44 55 28 b7  0a be 9f 92    .......MDU(.....
+0020: 00 00 00 00  00 00 0a be  9f f4                       ..........      
+
+
+2026-03-14 16:00:21 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    Read All packets on C:\project_offline\pcap_input\live_capture.pcap
+2026-03-14 16:08:05 INFO  cic.cs.unb.ca.ifm.Cmd    You select: C:/project_offline/pcap_input
+2026-03-14 16:08:05 INFO  cic.cs.unb.ca.ifm.Cmd    Out folder: C:/project_offline/flow_output
+2026-03-14 16:08:06 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    Invalid [0,48,48) range.
+JMemory: JMemory@196b12d9aeaclass org.jnetpcap.protocol.network.Ip4: size=20 bytes
+JMemory: owner=nio.JMemoryPool$Block.class(size=32768/offset=15914)
+********************************************************************************
+0000:*cc 47 40 e2  1c a3 b6 4d  44 55 28 b7  08 06 00 01    .G@....MDU(.....
+0010: 08 00 06 04  00 01 b6 4d  44 55 28 b7  0a be 9f 92    .......MDU(.....
+0020: 00 00 00 00  00 00 0a be  9f f4                       ..........      
+
+
+2026-03-14 16:08:06 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-03-14 16:08:06 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-03-14 16:08:06 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-03-14 16:08:06 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 72 flow
+2026-03-14 16:08:06 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 71 flow
+2026-03-14 16:08:06 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 72 flow
+2026-03-14 16:08:06 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-03-14 16:08:06 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-03-14 16:08:06 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-03-14 16:08:06 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 92 flow
+2026-03-14 16:08:06 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 91 flow
+2026-03-14 16:08:06 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 90 flow
+2026-03-14 16:08:06 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-03-14 16:08:06 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-03-14 16:08:06 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 103 flow
+2026-03-14 16:08:06 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-03-14 16:08:06 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-03-14 16:08:06 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 103 flow
+2026-03-14 16:08:06 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-03-14 16:08:06 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-03-14 16:08:06 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-03-14 16:08:06 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 105 flow
+2026-03-14 16:08:06 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 104 flow
+2026-03-14 16:08:06 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 103 flow
+2026-03-14 16:08:06 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 105 flow
+2026-03-14 16:08:06 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 105 flow
+2026-03-14 16:08:06 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-03-14 16:08:06 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-03-14 16:08:06 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 107 flow
+2026-03-14 16:08:06 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 106 flow
+2026-03-14 16:08:06 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-03-14 16:08:06 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-03-14 16:08:06 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-03-14 16:08:06 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-03-14 16:08:06 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-03-14 16:08:06 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-03-14 16:08:06 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 247 flow
+2026-03-14 16:08:06 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 246 flow
+2026-03-14 16:08:06 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 245 flow
+2026-03-14 16:08:06 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 244 flow
+2026-03-14 16:08:06 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 243 flow
+2026-03-14 16:08:06 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 248 flow
+2026-03-14 16:08:06 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-03-14 16:08:06 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-03-14 16:08:06 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-03-14 16:08:06 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-03-14 16:08:06 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-03-14 16:08:06 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-03-14 16:08:06 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 250 flow
+2026-03-14 16:08:06 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 249 flow
+2026-03-14 16:08:06 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 248 flow
+2026-03-14 16:08:06 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 247 flow
+2026-03-14 16:08:06 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 246 flow
+2026-03-14 16:08:06 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 251 flow
+2026-03-14 16:08:06 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-03-14 16:08:06 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 258 flow
+2026-03-14 16:08:06 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-03-14 16:08:06 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-03-14 16:08:06 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 268 flow
+2026-03-14 16:08:06 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 267 flow
+2026-03-14 16:08:06 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    Read All packets on C:\project_offline\pcap_input\live_capture.pcap
+2026-03-14 16:38:36 INFO  cic.cs.unb.ca.ifm.Cmd    You select: C:/project_offline/pcap_input
+2026-03-14 16:38:36 INFO  cic.cs.unb.ca.ifm.Cmd    Out folder: C:/project_offline/flow_output
+2026-03-14 16:38:37 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    Invalid [0,48,48) range.
+JMemory: JMemory@1f5353e6e74class org.jnetpcap.protocol.network.Ip4: size=24 bytes
+JMemory: owner=nio.JMemoryPool$Block.class(size=32768/offset=4532)
+********************************************************************************
+0000:*cc 47 40 e2  1c a3 b6 4d  44 55 28 b7  08 06 00 01    .G@....MDU(.....
+0010: 08 00 06 04  00 02 b6 4d  44 55 28 b7  0a be 9f 92    .......MDU(.....
+0020: cc 47 40 e2  1c a3 0a be  9f f4                       .G@.......      
+
+
+2026-03-14 16:38:37 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-03-14 16:38:37 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagRST current has 132 flow
+2026-03-14 16:38:37 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    null
+********************************************************************************
+0000:*33 33 00 00  00 01 b6 4d  44 55 28 b7* 86 dd 60 00    33.....MDU(...`.
+0010: 8c e8 00 58  3a ff fe 80  00 00 00 00  00 00 b4 4d    ...X:..........M
+0020: 44 ff fe 55  28 b7 ff 02  00 00 00 00  00 00 00 00    D..U(...........
+0030: 00 00 00 00  00 01 86 00  dd 38 3f 08  1c 20 00 00    .........8?.. ..
+0040: 00 00 00 00  00 00 01 01  b6 4d 44 55  28 b7 05 01    .........MDU(...
+0050: 00 00 00 00  05 78 03 04  40 c0 00 00  1c 20 00 00    .....x..@.... ..
+0060: 1c 20 00 00  00 00 24 09  40 f4 10 1e  2c 30 00 00    . ....$.@...,0..
+0070: 00 00 00 00  00 00 19 03  00 00 00 00  1c 20 24 09    ............. $.
+0080: 40 f4 10 1e  2c 30 00 00  00 00 00 00  00 9a*         @...,0........  
+
+
+2026-03-14 16:38:37 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    Invalid [0,48,48) range.
+JMemory: JMemory@1f53551329eclass org.jnetpcap.protocol.network.Ip4: size=24 bytes
+JMemory: owner=nio.JMemoryPool$Block.class(size=32768/offset=12382)
+********************************************************************************
+0000:*cc 47 40 e2  1c a3 b6 4d  44 55 28 b7  08 06 00 01    .G@....MDU(.....
+0010: 08 00 06 04  00 01 b6 4d  44 55 28 b7  0a be 9f 92    .......MDU(.....
+0020: 00 00 00 00  00 00 0a be  9f f4                       ..........      
+
+
+2026-03-14 16:38:37 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    Read All packets on C:\project_offline\pcap_input\live_capture.pcap
+2026-03-14 23:13:47 INFO  cic.cs.unb.ca.ifm.Cmd    You select: C:/project_offline/pcap_input
+2026-03-14 23:13:47 INFO  cic.cs.unb.ca.ifm.Cmd    Out folder: C:/project_offline/flow_output
+2026-03-14 23:13:48 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    Invalid [0,48,48) range.
+JMemory: JMemory@29315f2f068class org.jnetpcap.protocol.network.Ip4: size=48 bytes
+JMemory: owner=nio.JMemoryPool$Block.class(size=32768/offset=28472)
+********************************************************************************
+0000:*cc 47 40 e2  1c a3 b6 4d  44 55 28 b7  08 06 00 01    .G@....MDU(.....
+0010: 08 00 06 04  00 01 b6 4d  44 55 28 b7  c0 a8 ed c6    .......MDU(.....
+0020: 00 00 00 00  00 00 c0 a8  ed f4                       ..........      
+
+
+2026-03-14 23:13:48 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    Invalid [0,48,48) range.
+JMemory: JMemory@29315eac018class org.jnetpcap.protocol.network.Ip4: size=24 bytes
+JMemory: owner=nio.JMemoryPool$Block.class(size=32768/offset=25368)
+********************************************************************************
+0000:*cc 47 40 e2  1c a3 b6 4d  44 55 28 b7  08 06 00 01    .G@....MDU(.....
+0010: 08 00 06 04  00 02 b6 4d  44 55 28 b7  c0 a8 ed c6    .......MDU(.....
+0020: cc 47 40 e2  1c a3 c0 a8  ed f4                       .G@.......      
+
+
+2026-03-14 23:13:48 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    Invalid [0,48,48) range.
+JMemory: JMemory@29315f34f06class org.jnetpcap.protocol.network.Ip4: size=48 bytes
+JMemory: owner=nio.JMemoryPool$Block.class(size=32768/offset=19910)
+********************************************************************************
+0000:*cc 47 40 e2  1c a3 b6 4d  44 55 28 b7  08 06 00 01    .G@....MDU(.....
+0010: 08 00 06 04  00 01 b6 4d  44 55 28 b7  c0 a8 ed c6    .......MDU(.....
+0020: 00 00 00 00  00 00 c0 a8  ed f4                       ..........      
+
+
+2026-03-14 23:13:48 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    Read All packets on C:\project_offline\pcap_input\live_capture.pcap
+2026-03-14 23:18:53 INFO  cic.cs.unb.ca.ifm.Cmd    You select: C:/project_offline/pcap_input
+2026-03-14 23:18:53 INFO  cic.cs.unb.ca.ifm.Cmd    Out folder: C:/project_offline/flow_output
+2026-03-14 23:18:54 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    null
+********************************************************************************
+0000:*cc 47 40 e2  1c a3 b6 4d  44 55 28 b7  86 dd 60 05    .G@....MDU(...`.
+0010: c3 44 00 14  06 1a 20 01  48 9a 36 04  00 00 00 00    .D.... .H.6.....
+0020: 00 00 00 00  07 c0 24 09  40 f4 10 01  9c 60 b1 4e*   ......$.@....`.N
+0030: d3 3b e6 ab  23 46 01 bb  fe 3f 4f d3  56 7c 00 00    .;..#F...?O.V|..
+0040: 00 00 50 04  00 00 c3 5b  00 00*                      ..P....[..      
+
+
+2026-03-14 23:18:54 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    Invalid [0,48,48) range.
+JMemory: JMemory@1dcebfdee78class org.jnetpcap.protocol.network.Ip4: size=24 bytes
+JMemory: owner=nio.JMemoryPool$Block.class(size=32768/offset=4520)
+********************************************************************************
+0000:*cc 47 40 e2  1c a3 b6 4d  44 55 28 b7  08 06 00 01    .G@....MDU(.....
+0010: 08 00 06 04  00 02 b6 4d  44 55 28 b7  c0 a8 ed c6    .......MDU(.....
+0020: cc 47 40 e2  1c a3 c0 a8  ed f4                       .G@.......      
+
+
+2026-03-14 23:18:54 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    Invalid [0,48,48) range.
+JMemory: JMemory@1dcebfdee78class org.jnetpcap.protocol.network.Ip4: size=24 bytes
+JMemory: owner=nio.JMemoryPool$Block.class(size=32768/offset=4520)
+********************************************************************************
+0000:*cc 47 40 e2  1c a3 b6 4d  44 55 28 b7  08 06 00 01    .G@....MDU(.....
+0010: 08 00 06 04  00 01 b6 4d  44 55 28 b7  c0 a8 ed c6    .......MDU(.....
+0020: 00 00 00 00  00 00 c0 a8  ed f4                       ..........      
+
+
+2026-03-14 23:18:54 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    Invalid [0,48,48) range.
+JMemory: JMemory@1dcebfef4ecclass org.jnetpcap.protocol.network.Ip4: size=48 bytes
+JMemory: owner=nio.JMemoryPool$Block.class(size=32768/offset=6140)
+********************************************************************************
+0000:*cc 47 40 e2  1c a3 b6 4d  44 55 28 b7  08 06 00 01    .G@....MDU(.....
+0010: 08 00 06 04  00 01 b6 4d  44 55 28 b7  c0 a8 ed c6    .......MDU(.....
+0020: 00 00 00 00  00 00 c0 a8  ed f4                       ..........      
+
+
+2026-03-14 23:18:54 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    null
+********************************************************************************
+0000:*33 33 00 00  00 fb b6 4d  44 55 28 b7* 86 dd 60 03    33.....MDU(...`.
+0010: de f0 00 35  11 ff fe 80  00 00 00 00  00 00 b4 4d    ...5...........M
+0020: 44 ff fe 55  28 b7 ff 02  00 00 00 00  00 00 00 00    D..U(...........
+0030: 00 00 00 00  00 fb 14 e9  14 e9 00 35  8f 9a 00 00    ...........5....
+0040: 00 00 00 01  00 00 00 00  00 00 10 5f  73 70 6f 74    ..........._spot
+0050: 69 66 79 2d  63 6f 6e 6e  65 63 74 04  5f 74 63 70    ify-connect._tcp
+0060: 05 6c 6f 63  61 6c 00 00  0c 00 01*                   .local.....     
+
+
+2026-03-14 23:18:54 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    Read All packets on C:\project_offline\pcap_input\live_capture.pcap

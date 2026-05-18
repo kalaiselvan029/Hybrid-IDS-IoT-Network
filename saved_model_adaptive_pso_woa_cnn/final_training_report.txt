@@ -1,0 +1,35 @@
+ADAPTIVE PSO-WOA + CNN MODEL REPORT
+============================================================
+Model Evaluate Accuracy : 0.753460
+Sklearn Accuracy        : 0.753460
+Model Loss              : 1.957307
+Adaptive PSO-WOA Fitness: 0.875579
+
+Classes:
+['dos', 'normal', 'probe', 'r2l', 'u2r']
+
+Selected Feature Count:
+14
+
+Selected Features:
+['duration', 'protocol_type', 'service', 'flag', 'src_bytes', 'dst_bytes', 'logged_in', 'count', 'same_srv_rate', 'diff_srv_rate', 'dst_host_srv_count', 'dst_host_diff_srv_rate', 'dst_host_same_src_port_rate', 'dst_host_srv_diff_host_rate']
+
+Classification Report:
+              precision    recall  f1-score   support
+
+         dos     0.9646    0.7521    0.8452      7460
+      normal     0.6534    0.9593    0.7774      9711
+       probe     0.8336    0.5878    0.6894      2421
+         r2l     0.9352    0.2153    0.3500      2885
+         u2r     0.1515    0.2239    0.1807        67
+
+    accuracy                         0.7535     22544
+   macro avg     0.7077    0.5477    0.5685     22544
+weighted avg     0.8103    0.7535    0.7339     22544
+
+Confusion Matrix:
+[[5611 1790   53    0    6]
+ [ 141 9316  197   25   32]
+ [  60  930 1423    7    1]
+ [   5 2181   33  621   45]
+ [   0   40    1   11   15]]

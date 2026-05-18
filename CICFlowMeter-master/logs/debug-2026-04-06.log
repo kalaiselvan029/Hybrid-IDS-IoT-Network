@@ -1,0 +1,472 @@
+2026-04-06 12:13:36 INFO  cic.cs.unb.ca.ifm.Cmd    You select: c:/Final/pcap_input
+2026-04-06 12:13:36 INFO  cic.cs.unb.ca.ifm.Cmd    Out folder: c:/Final/flow_output
+2026-04-06 12:13:37 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    null
+********************************************************************************
+0000:*d2 5a 65 20  f1 03 cc 47* 40 e2 1c a3  86 dd 60 0f    .Ze ...G@.....`.
+0010: c1 02 00 5f  11 3f fe 80  00 00 00 00  00 00 cc e7    ..._.?..........
+0020: e6 5a ee ab  f8 62 fe 80  00 00 00 00  00 00 08 51    .Z...b.........Q
+0030: 3a aa 93 86  cb 0b c3 95  00 35 00 5f  a5 1c 53 bf    :........5._..S.
+0040: 01 00 00 01  00 00 00 00  00 00 16 61  6b 73 2d 70    ...........aks-p
+0050: 72 6f 64 2d  73 6f 75 74  68 65 61 73  74 61 73 69    rod-southeastasi
+0060: 61 0c 61 63  63 65 73 73  2d 70 6f 69  6e 74 0e 63    a.access-point.c
+0070: 6c 6f 75 64  6d 65 73 73  61 67 69 6e  67 04 65 64    loudmessaging.ed
+0080: 67 65 09 6d  69 63 72 6f  73 6f 66 74  03 63 6f 6d    ge.microsoft.com
+0090: 00 00 41 00  01*                                      ..A..           
+
+
+2026-04-06 12:13:37 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    null
+********************************************************************************
+0000:*d2 5a 65 20  f1 03 cc 47* 40 e2 1c a3  86 dd 60 06    .Ze ...G@.....`.
+0010: 7b 98 00 5f  11 3f fe 80  00 00 00 00  00 00 cc e7    {.._.?..........
+0020: e6 5a ee ab  f8 62 fe 80  00 00 00 00  00 00 08 51    .Z...b.........Q
+0030: 3a aa 93 86  cb 0b ca cb  00 35 00 5f  1b 60 16 46    :........5._.`.F
+0040: 01 00 00 01  00 00 00 00  00 00 16 61  6b 73 2d 70    ...........aks-p
+0050: 72 6f 64 2d  73 6f 75 74  68 65 61 73  74 61 73 69    rod-southeastasi
+0060: 61 0c 61 63  63 65 73 73  2d 70 6f 69  6e 74 0e 63    a.access-point.c
+0070: 6c 6f 75 64  6d 65 73 73  61 67 69 6e  67 04 65 64    loudmessaging.ed
+0080: 67 65 09 6d  69 63 72 6f  73 6f 66 74  03 63 6f 6d    ge.microsoft.com
+0090: 00 00 01 00  01*                                      .....           
+
+
+2026-04-06 12:13:37 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 9 flow
+2026-04-06 12:13:37 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-04-06 12:13:37 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    null
+********************************************************************************
+0000:*33 33 00 00  00 fb d2 5a  65 20 f1 03* 86 dd 60 0d    33.....Ze ....`.
+0010: 5a d0 00 30  11 01 fe 80  00 00 00 00  00 00 08 51    Z..0...........Q
+0020: 3a aa 93 86  cb 0b ff 02  00 00 00 00  00 00 00 00    :...............
+0030: 00 00 00 00  00 fb 14 e9  14 e9 00 30  eb 97 00 00    ...........0....
+0040: 00 00 00 01  00 00 00 00  00 00 0b 5f  67 6f 6f 67    ..........._goog
+0050: 6c 65 63 61  73 74 04 5f  74 63 70 05  6c 6f 63 61    lecast._tcp.loca
+0060: 6c 00 00 0c  00 01*                                   l.....          
+
+
+2026-04-06 12:13:37 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    null
+********************************************************************************
+0000:*33 33 00 00  00 fb d2 5a  65 20 f1 03* 86 dd 60 0d    33.....Ze ....`.
+0010: 5a d0 00 30  11 01 fe 80  00 00 00 00  00 00 08 51    Z..0...........Q
+0020: 3a aa 93 86  cb 0b ff 02  00 00 00 00  00 00 00 00    :...............
+0030: 00 00 00 00  00 fb 14 e9  14 e9 00 30  eb 97 00 00    ...........0....
+0040: 00 00 00 01  00 00 00 00  00 00 0b 5f  67 6f 6f 67    ..........._goog
+0050: 6c 65 63 61  73 74 04 5f  74 63 70 05  6c 6f 63 61    lecast._tcp.loca
+0060: 6c 00 00 0c  00 01*                                   l.....          
+
+
+2026-04-06 12:13:37 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    null
+********************************************************************************
+0000:*33 33 00 00  00 fb d2 5a  65 20 f1 03* 86 dd 60 07    33.....Ze ....`.
+0010: 55 4f 00 30  11 01 fe 80  00 00 00 00  00 00 08 51    UO.0...........Q
+0020: 3a aa 93 86  cb 0b ff 02  00 00 00 00  00 00 00 00    :...............
+0030: 00 00 00 00  00 fb 14 e9  14 e9 00 30  eb 97 00 00    ...........0....
+0040: 00 00 00 01  00 00 00 00  00 00 0b 5f  67 6f 6f 67    ..........._goog
+0050: 6c 65 63 61  73 74 04 5f  74 63 70 05  6c 6f 63 61    lecast._tcp.loca
+0060: 6c 00 00 0c  00 01*                                   l.....          
+
+
+2026-04-06 12:13:37 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    null
+********************************************************************************
+0000:*33 33 00 00  00 fb d2 5a  65 20 f1 03* 86 dd 60 07    33.....Ze ....`.
+0010: 55 4f 00 30  11 01 fe 80  00 00 00 00  00 00 08 51    UO.0...........Q
+0020: 3a aa 93 86  cb 0b ff 02  00 00 00 00  00 00 00 00    :...............
+0030: 00 00 00 00  00 fb 14 e9  14 e9 00 30  eb 97 00 00    ...........0....
+0040: 00 00 00 01  00 00 00 00  00 00 0b 5f  67 6f 6f 67    ..........._goog
+0050: 6c 65 63 61  73 74 04 5f  74 63 70 05  6c 6f 63 61    lecast._tcp.loca
+0060: 6c 00 00 0c  00 01*                                   l.....          
+
+
+2026-04-06 12:13:37 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    null
+********************************************************************************
+0000:*d2 5a 65 20  f1 03 cc 47* 40 e2 1c a3  86 dd 60 0e    .Ze ...G@.....`.
+0010: 8b 6e 00 2c  11 3f fe 80  00 00 00 00  00 00 cc e7    .n.,.?..........
+0020: e6 5a ee ab  f8 62 fe 80  00 00 00 00  00 00 08 51    .Z...b.........Q
+0030: 3a aa 93 86  cb 0b e0 ad  00 35 00 2c  5d d7 61 11    :........5.,].a.
+0040: 01 00 00 01  00 00 00 00  00 00 06 65  64 67 65 64    ...........edged
+0050: 6c 02 6d 65  04 67 76 74  31 03 63 6f  6d 00 00 01    l.me.gvt1.com...
+0060: 00 01*                                                ..              
+
+
+2026-04-06 12:13:37 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    null
+********************************************************************************
+0000:*d2 5a 65 20  f1 03 cc 47* 40 e2 1c a3  86 dd 60 01    .Ze ...G@.....`.
+0010: 10 26 00 2e  11 3f fe 80  00 00 00 00  00 00 cc e7    .&...?..........
+0020: e6 5a ee ab  f8 62 fe 80  00 00 00 00  00 00 08 51    .Z...b.........Q
+0030: 3a aa 93 86  cb 0b e9 a2  00 35 00 2e  4c 03 3b cf    :........5..L.;.
+0040: 01 00 00 01  00 00 00 00  00 00 01 61  03 6e 65 6c    ...........a.nel
+0050: 0a 63 6c 6f  75 64 66 6c  61 72 65 03  63 6f 6d 00    .cloudflare.com.
+0060: 00 41 00 01*                                          .A..            
+
+
+2026-04-06 12:13:37 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    null
+********************************************************************************
+0000:*d2 5a 65 20  f1 03 cc 47* 40 e2 1c a3  86 dd 60 05    .Ze ...G@.....`.
+0010: 65 4a 00 2e  11 3f fe 80  00 00 00 00  00 00 cc e7    eJ...?..........
+0020: e6 5a ee ab  f8 62 fe 80  00 00 00 00  00 00 08 51    .Z...b.........Q
+0030: 3a aa 93 86  cb 0b d3 e3  00 35 00 2e  1c 92 81 3f    :........5.....?
+0040: 01 00 00 01  00 00 00 00  00 00 01 61  03 6e 65 6c    ...........a.nel
+0050: 0a 63 6c 6f  75 64 66 6c  61 72 65 03  63 6f 6d 00    .cloudflare.com.
+0060: 00 01 00 01*                                          ....            
+
+
+2026-04-06 12:13:37 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    null
+********************************************************************************
+0000:*d2 5a 65 20  f1 03 cc 47* 40 e2 1c a3  86 dd 60 0a    .Ze ...G@.....`.
+0010: dd e2 00 28  11 3f fe 80  00 00 00 00  00 00 cc e7    ...(.?..........
+0020: e6 5a ee ab  f8 62 fe 80  00 00 00 00  00 00 08 51    .Z...b.........Q
+0030: 3a aa 93 86  cb 0b ce 4a  00 35 00 28  3e 41 d2 7a    :......J.5.(>A.z
+0040: 01 00 00 01  00 00 00 00  00 00 02 77  73 07 63 68    ...........ws.ch
+0050: 61 74 67 70  74 03 63 6f  6d 00 00 41  00 01*         atgpt.com..A..  
+
+
+2026-04-06 12:13:37 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    null
+********************************************************************************
+0000:*d2 5a 65 20  f1 03 cc 47* 40 e2 1c a3  86 dd 60 07    .Ze ...G@.....`.
+0010: 94 62 00 28  11 3f fe 80  00 00 00 00  00 00 cc e7    .b.(.?..........
+0020: e6 5a ee ab  f8 62 fe 80  00 00 00 00  00 00 08 51    .Z...b.........Q
+0030: 3a aa 93 86  cb 0b d6 57  00 35 00 28  3a 59 ce 95    :......W.5.(:Y..
+0040: 01 00 00 01  00 00 00 00  00 00 02 77  73 07 63 68    ...........ws.ch
+0050: 61 74 67 70  74 03 63 6f  6d 00 00 01  00 01*         atgpt.com.....  
+
+
+2026-04-06 12:13:37 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    null
+********************************************************************************
+0000:*d2 5a 65 20  f1 03 cc 47* 40 e2 1c a3  86 dd 60 06    .Ze ...G@.....`.
+0010: 9d d8 00 2a  11 3f fe 80  00 00 00 00  00 00 cc e7    ...*.?..........
+0020: e6 5a ee ab  f8 62 fe 80  00 00 00 00  00 00 08 51    .Z...b.........Q
+0030: 3a aa 93 86  cb 0b fb c0  00 35 00 2a  b9 96 07 ed    :........5.*....
+0040: 01 00 00 01  00 00 00 00  00 00 03 77  77 77 08 62    ...........www.b
+0050: 69 6e 67 61  70 69 73 03  63 6f 6d 00  00 41 00 01*   ingapis.com..A..
+
+
+2026-04-06 12:13:37 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    null
+********************************************************************************
+0000:*d2 5a 65 20  f1 03 cc 47* 40 e2 1c a3  86 dd 60 0d    .Ze ...G@.....`.
+0010: dc af 00 2a  11 3f fe 80  00 00 00 00  00 00 cc e7    ...*.?..........
+0020: e6 5a ee ab  f8 62 fe 80  00 00 00 00  00 00 08 51    .Z...b.........Q
+0030: 3a aa 93 86  cb 0b dc 68  00 35 00 2a  47 ae 99 6d    :......h.5.*G..m
+0040: 01 00 00 01  00 00 00 00  00 00 03 77  77 77 08 62    ...........www.b
+0050: 69 6e 67 61  70 69 73 03  63 6f 6d 00  00 01 00 01*   ingapis.com.....
+
+
+2026-04-06 12:13:37 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    Read All packets on c:\Final\pcap_input\live_capture.pcap
+2026-04-06 12:14:40 INFO  cic.cs.unb.ca.ifm.Cmd    You select: c:/Final/pcap_input
+2026-04-06 12:14:40 INFO  cic.cs.unb.ca.ifm.Cmd    Out folder: c:/Final/flow_output
+2026-04-06 12:14:41 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagRST current has 19 flow
+2026-04-06 12:14:41 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagRST current has 19 flow
+2026-04-06 12:14:41 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    null
+********************************************************************************
+0000:*d2 5a 65 20  f1 03 cc 47* 40 e2 1c a3  86 dd 60 0e    .Ze ...G@.....`.
+0010: 8b 6e 00 2c  11 3f fe 80  00 00 00 00  00 00 cc e7    .n.,.?..........
+0020: e6 5a ee ab  f8 62 fe 80  00 00 00 00  00 00 08 51    .Z...b.........Q
+0030: 3a aa 93 86  cb 0b e0 ad  00 35 00 2c  7f 74 3f 74    :........5.,.t?t
+0040: 01 00 00 01  00 00 00 00  00 00 06 65  64 67 65 64    ...........edged
+0050: 6c 02 6d 65  04 67 76 74  31 03 63 6f  6d 00 00 01    l.me.gvt1.com...
+0060: 00 01*                                                ..              
+
+
+2026-04-06 12:14:41 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    Read All packets on c:\Final\pcap_input\live_capture.pcap
+2026-04-06 12:15:10 INFO  cic.cs.unb.ca.ifm.Cmd    You select: c:/Final/pcap_input
+2026-04-06 12:15:10 INFO  cic.cs.unb.ca.ifm.Cmd    Out folder: c:/Final/flow_output
+2026-04-06 12:15:11 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    null
+********************************************************************************
+0000:*d2 5a 65 20  f1 03 cc 47* 40 e2 1c a3  86 dd 60 0e    .Ze ...G@.....`.
+0010: a9 26 00 25  11 3f fe 80  00 00 00 00  00 00 cc e7    .&.%.?..........
+0020: e6 5a ee ab  f8 62 fe 80  00 00 00 00  00 00 08 51    .Z...b.........Q
+0030: 3a aa 93 86  cb 0b ef 6b  00 35 00 25  3f 70 8d 40    :......k.5.%?p.@
+0040: 01 00 00 01  00 00 00 00  00 00 07 63  68 61 74 67    ...........chatg
+0050: 70 74 03 63  6f 6d 00 00  41 00 01*                   pt.com..A..     
+
+
+2026-04-06 12:15:11 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    null
+********************************************************************************
+0000:*d2 5a 65 20  f1 03 cc 47* 40 e2 1c a3  86 dd 60 0b    .Ze ...G@.....`.
+0010: b5 d3 00 25  11 3f fe 80  00 00 00 00  00 00 cc e7    ...%.?..........
+0020: e6 5a ee ab  f8 62 fe 80  00 00 00 00  00 00 08 51    .Z...b.........Q
+0030: 3a aa 93 86  cb 0b e0 a8  00 35 00 25  ba 05 61 6e    :........5.%..an
+0040: 01 00 00 01  00 00 00 00  00 00 07 63  68 61 74 67    ...........chatg
+0050: 70 74 03 63  6f 6d 00 00  01 00 01*                   pt.com.....     
+
+
+2026-04-06 12:15:11 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    null
+********************************************************************************
+0000:*d2 5a 65 20  f1 03 cc 47* 40 e2 1c a3  86 dd 60 00    .Ze ...G@.....`.
+0010: 00 00 00 20  3a ff fe 80  00 00 00 00  00 00 cc e7    ... :...........
+0020: e6 5a ee ab  f8 62 fe 80  00 00 00 00  00 00 08 51    .Z...b.........Q
+0030: 3a aa 93 86  cb 0b 87 00  74 e7 00 00  00 00 fe 80    :.......t.......
+0040: 00 00 00 00  00 00 08 51  3a aa 93 86  cb 0b 01 01    .......Q:.......
+0050: cc 47 40 e2  1c a3*                                   .G@...          
+
+
+2026-04-06 12:15:11 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    Read All packets on c:\Final\pcap_input\live_capture.pcap
+2026-04-06 12:15:41 INFO  cic.cs.unb.ca.ifm.Cmd    You select: c:/Final/pcap_input
+2026-04-06 12:15:41 INFO  cic.cs.unb.ca.ifm.Cmd    Out folder: c:/Final/flow_output
+2026-04-06 12:15:42 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 6 flow
+2026-04-06 12:15:42 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    Read All packets on c:\Final\pcap_input\live_capture.pcap
+2026-04-06 12:16:13 INFO  cic.cs.unb.ca.ifm.Cmd    You select: c:/Final/pcap_input
+2026-04-06 12:16:13 INFO  cic.cs.unb.ca.ifm.Cmd    Out folder: c:/Final/flow_output
+2026-04-06 12:16:13 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    null
+********************************************************************************
+0000:*33 33 00 01  00 03 80 9d  65 ee ad f2* 86 dd 60 03    33......e.....`.
+0010: 96 59 00 1c  11 01 fe 80  00 00 00 00  00 00 1d 2f    .Y............./
+0020: a4 3f 26 10  03 9c ff 02  00 00 00 00  00 00 00 00    .?&.............
+0030: 00 00 00 01  00 03 e4 1c  14 eb 00 1c  fb 8e ef 03    ................
+0040: 00 00 00 01  00 00 00 00  00 00 02 76  31 00 00 01    ...........v1...
+0050: 00 01*                                                ..              
+
+
+2026-04-06 12:16:13 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    null
+********************************************************************************
+0000:*33 33 00 01  00 03 80 9d  65 ee ad f2* 86 dd 60 0b    33......e.....`.
+0010: 02 a2 00 1c  11 01 fe 80  00 00 00 00  00 00 1d 2f    .............../
+0020: a4 3f 26 10  03 9c ff 02  00 00 00 00  00 00 00 00    .?&.............
+0030: 00 00 00 01  00 03 e5 bf  14 eb 00 1c  20 43 c8 ac    ............ C..
+0040: 00 00 00 01  00 00 00 00  00 00 02 76  31 00 00 01    ...........v1...
+0050: 00 01*                                                ..              
+
+
+2026-04-06 12:16:13 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    null
+********************************************************************************
+0000:*33 33 00 01  00 03 80 9d  65 ee ad f2* 86 dd 60 06    33......e.....`.
+0010: 1c 2d 00 1c  11 01 fe 80  00 00 00 00  00 00 1d 2f    .-............./
+0020: a4 3f 26 10  03 9c ff 02  00 00 00 00  00 00 00 00    .?&.............
+0030: 00 00 00 01  00 03 f7 7f  14 eb 00 1c  fe 42 d8 ec    .............B..
+0040: 00 00 00 01  00 00 00 00  00 00 02 76  31 00 00 01    ...........v1...
+0050: 00 01*                                                ..              
+
+
+2026-04-06 12:16:13 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    null
+********************************************************************************
+0000:*33 33 00 01  00 03 80 9d  65 ee ad f2* 86 dd 60 06    33......e.....`.
+0010: 1c 2d 00 1c  11 01 fe 80  00 00 00 00  00 00 1d 2f    .-............./
+0020: a4 3f 26 10  03 9c ff 02  00 00 00 00  00 00 00 00    .?&.............
+0030: 00 00 00 01  00 03 f7 7f  14 eb 00 1c  fe 42 d8 ec    .............B..
+0040: 00 00 00 01  00 00 00 00  00 00 02 76  31 00 00 01    ...........v1...
+0050: 00 01*                                                ..              
+
+
+2026-04-06 12:16:13 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    Read All packets on c:\Final\pcap_input\live_capture.pcap
+2026-04-06 12:16:48 INFO  cic.cs.unb.ca.ifm.Cmd    You select: c:/Final/pcap_input
+2026-04-06 12:16:48 INFO  cic.cs.unb.ca.ifm.Cmd    Out folder: c:/Final/flow_output
+2026-04-06 12:16:49 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    Read All packets on c:\Final\pcap_input\live_capture.pcap
+2026-04-06 12:17:21 INFO  cic.cs.unb.ca.ifm.Cmd    You select: c:/Final/pcap_input
+2026-04-06 12:17:21 INFO  cic.cs.unb.ca.ifm.Cmd    Out folder: c:/Final/flow_output
+2026-04-06 12:17:21 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    null
+********************************************************************************
+0000:*d2 5a 65 20  f1 03 cc 47* 40 e2 1c a3  86 dd 60 0e    .Ze ...G@.....`.
+0010: 8b 6e 00 28  11 3f fe 80  00 00 00 00  00 00 cc e7    .n.(.?..........
+0020: e6 5a ee ab  f8 62 fe 80  00 00 00 00  00 00 08 51    .Z...b.........Q
+0030: 3a aa 93 86  cb 0b e0 ad  00 35 00 28  26 fc 3c 44    :........5.(&.<D
+0040: 01 00 00 01  00 00 00 00  00 00 05 6c  6f 67 69 6e    ...........login
+0050: 04 6c 69 76  65 03 63 6f  6d 00 00 01  00 01*         .live.com.....  
+
+
+2026-04-06 12:17:21 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-04-06 12:17:21 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 10 flow
+2026-04-06 12:17:21 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    null
+********************************************************************************
+0000:*d2 5a 65 20  f1 03 cc 47* 40 e2 1c a3  86 dd 60 0e    .Ze ...G@.....`.
+0010: 8b 6e 00 2c  11 3f fe 80  00 00 00 00  00 00 cc e7    .n.,.?..........
+0020: e6 5a ee ab  f8 62 fe 80  00 00 00 00  00 00 08 51    .Z...b.........Q
+0030: 3a aa 93 86  cb 0b e0 ad  00 35 00 2c  fe 69 19 59    :........5.,.i.Y
+0040: 01 00 00 01  00 00 00 00  00 00 04 77  64 63 70 09    ...........wdcp.
+0050: 6d 69 63 72  6f 73 6f 66  74 03 63 6f  6d 00 00 01    microsoft.com...
+0060: 00 01*                                                ..              
+
+
+2026-04-06 12:17:21 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    Read All packets on c:\Final\pcap_input\live_capture.pcap
+2026-04-06 12:17:54 INFO  cic.cs.unb.ca.ifm.Cmd    You select: c:/Final/pcap_input
+2026-04-06 12:17:54 INFO  cic.cs.unb.ca.ifm.Cmd    Out folder: c:/Final/flow_output
+2026-04-06 12:17:55 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    Read All packets on c:\Final\pcap_input\live_capture.pcap
+2026-04-06 12:18:30 INFO  cic.cs.unb.ca.ifm.Cmd    You select: c:/Final/pcap_input
+2026-04-06 12:18:30 INFO  cic.cs.unb.ca.ifm.Cmd    Out folder: c:/Final/flow_output
+2026-04-06 12:18:30 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    null
+********************************************************************************
+0000:*d2 5a 65 20  f1 03 cc 47* 40 e2 1c a3  86 dd 60 0c    .Ze ...G@.....`.
+0010: fa 44 00 3b  11 3f fe 80  00 00 00 00  00 00 cc e7    .D.;.?..........
+0020: e6 5a ee ab  f8 62 fe 80  00 00 00 00  00 00 08 51    .Z...b.........Q
+0030: 3a aa 93 86  cb 0b fd e4  00 35 00 3b  cc e9 92 01    :........5.;....
+0040: 01 00 00 01  00 00 00 00  00 00 05 74  61 73 30 31    ...........tas01
+0050: 06 63 77 73  61 70 70 06  75 70 64 61  74 65 09 6d    .cwsapp.update.m
+0060: 69 63 72 6f  73 6f 66 74  03 63 6f 6d  00 00 01 00    icrosoft.com....
+0070: 01                                                    .               
+
+
+2026-04-06 12:18:30 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-04-06 12:18:30 WARN  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow received 2 FIN packets
+2026-04-06 12:18:30 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 16 flow
+2026-04-06 12:18:31 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 16 flow
+2026-04-06 12:18:31 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    null
+********************************************************************************
+0000:*d2 5a 65 20  f1 03 cc 47* 40 e2 1c a3  86 dd 60 00    .Ze ...G@.....`.
+0010: 00 00 00 20  3a ff fe 80  00 00 00 00  00 00 cc e7    ... :...........
+0020: e6 5a ee ab  f8 62 fe 80  00 00 00 00  00 00 08 51    .Z...b.........Q
+0030: 3a aa 93 86  cb 0b 88 00  1a 23 60 00  00 00 fe 80    :........#`.....
+0040: 00 00 00 00  00 00 cc e7  e6 5a ee ab  f8 62 02 01    .........Z...b..
+0050: cc 47 40 e2  1c a3*                                   .G@...          
+
+
+2026-04-06 12:18:31 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    null
+********************************************************************************
+0000:*d2 5a 65 20  f1 03 cc 47* 40 e2 1c a3  86 dd 60 00    .Ze ...G@.....`.
+0010: 00 00 00 20  3a ff fe 80  00 00 00 00  00 00 cc e7    ... :...........
+0020: e6 5a ee ab  f8 62 fe 80  00 00 00 00  00 00 08 51    .Z...b.........Q
+0030: 3a aa 93 86  cb 0b 87 00  74 e7 00 00  00 00 fe 80    :.......t.......
+0040: 00 00 00 00  00 00 08 51  3a aa 93 86  cb 0b 01 01    .......Q:.......
+0050: cc 47 40 e2  1c a3*                                   .G@...          
+
+
+2026-04-06 12:18:31 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    Read All packets on c:\Final\pcap_input\live_capture.pcap
+2026-04-06 12:19:05 INFO  cic.cs.unb.ca.ifm.Cmd    You select: c:/Final/pcap_input
+2026-04-06 12:19:05 INFO  cic.cs.unb.ca.ifm.Cmd    Out folder: c:/Final/flow_output
+2026-04-06 12:19:06 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagRST current has 3 flow
+2026-04-06 12:19:06 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagRST current has 3 flow
+2026-04-06 12:19:06 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    Read All packets on c:\Final\pcap_input\live_capture.pcap
+2026-04-06 12:19:39 INFO  cic.cs.unb.ca.ifm.Cmd    You select: c:/Final/pcap_input
+2026-04-06 12:19:39 INFO  cic.cs.unb.ca.ifm.Cmd    Out folder: c:/Final/flow_output
+2026-04-06 12:19:40 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    Read All packets on c:\Final\pcap_input\live_capture.pcap
+2026-04-06 12:20:14 INFO  cic.cs.unb.ca.ifm.Cmd    You select: c:/Final/pcap_input
+2026-04-06 12:20:14 INFO  cic.cs.unb.ca.ifm.Cmd    Out folder: c:/Final/flow_output
+2026-04-06 12:20:15 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    null
+********************************************************************************
+0000:*d2 5a 65 20  f1 03 cc 47* 40 e2 1c a3  86 dd 60 04    .Ze ...G@.....`.
+0010: a1 97 00 2c  11 3f fe 80  00 00 00 00  00 00 cc e7    ...,.?..........
+0020: e6 5a ee ab  f8 62 fe 80  00 00 00 00  00 00 08 51    .Z...b.........Q
+0030: 3a aa 93 86  cb 0b e6 b6  00 35 00 2c  2e 41 8a 9e    :........5.,.A..
+0040: 01 00 00 01  00 00 00 00  00 00 06 65  64 67 65 64    ...........edged
+0050: 6c 02 6d 65  04 67 76 74  31 03 63 6f  6d 00 00 01    l.me.gvt1.com...
+0060: 00 01*                                                ..              
+
+
+2026-04-06 12:20:15 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    null
+********************************************************************************
+0000:*d2 5a 65 20  f1 03 cc 47* 40 e2 1c a3  86 dd 60 04    .Ze ...G@.....`.
+0010: a1 97 00 39  11 3f fe 80  00 00 00 00  00 00 cc e7    ...9.?..........
+0020: e6 5a ee ab  f8 62 fe 80  00 00 00 00  00 00 08 51    .Z...b.........Q
+0030: 3a aa 93 86  cb 0b e6 b6  00 35 00 39  49 5d fe fa    :........5.9I]..
+0040: 01 00 00 01  00 00 00 00  00 00 0e 64  69 73 70 6c    ...........displ
+0050: 61 79 63 61  74 61 6c 6f  67 02 6d 70  09 6d 69 63    aycatalog.mp.mic
+0060: 72 6f 73 6f  66 74 03 63  6f 6d 00 00  01 00 01*      rosoft.com..... 
+
+
+2026-04-06 12:20:15 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-04-06 12:20:15 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    null
+********************************************************************************
+0000:*d2 5a 65 20  f1 03 cc 47* 40 e2 1c a3  86 dd 60 0d    .Ze ...G@.....`.
+0010: 19 a1 00 39  11 3f fe 80  00 00 00 00  00 00 cc e7    ...9.?..........
+0020: e6 5a ee ab  f8 62 fe 80  00 00 00 00  00 00 08 51    .Z...b.........Q
+0030: 3a aa 93 86  cb 0b d5 aa  00 35 00 39  03 f5 55 6f    :........5.9..Uo
+0040: 01 00 00 01  00 00 00 00  00 00 0e 64  69 73 70 6c    ...........displ
+0050: 61 79 63 61  74 61 6c 6f  67 02 6d 70  09 6d 69 63    aycatalog.mp.mic
+0060: 72 6f 73 6f  66 74 03 63  6f 6d 00 00  01 00 01*      rosoft.com..... 
+
+
+2026-04-06 12:20:15 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 12 flow
+2026-04-06 12:20:15 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-04-06 12:20:15 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 18 flow
+2026-04-06 12:20:15 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagRST current has 18 flow
+2026-04-06 12:20:15 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-04-06 12:20:15 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    null
+********************************************************************************
+0000:*d2 5a 65 20  f1 03 cc 47* 40 e2 1c a3  86 dd 60 0d    .Ze ...G@.....`.
+0010: 19 a1 00 39  11 3f fe 80  00 00 00 00  00 00 cc e7    ...9.?..........
+0020: e6 5a ee ab  f8 62 fe 80  00 00 00 00  00 00 08 51    .Z...b.........Q
+0030: 3a aa 93 86  cb 0b d5 aa  00 35 00 39  a1 5d b8 06    :........5.9.]..
+0040: 01 00 00 01  00 00 00 00  00 00 0e 64  69 73 70 6c    ...........displ
+0050: 61 79 63 61  74 61 6c 6f  67 02 6d 70  09 6d 69 63    aycatalog.mp.mic
+0060: 72 6f 73 6f  66 74 03 63  6f 6d 00 00  01 00 01*      rosoft.com..... 
+
+
+2026-04-06 12:20:15 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 19 flow
+2026-04-06 12:20:15 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-04-06 12:20:15 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 20 flow
+2026-04-06 12:20:15 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    null
+********************************************************************************
+0000:*d2 5a 65 20  f1 03 cc 47* 40 e2 1c a3  86 dd 60 0d    .Ze ...G@.....`.
+0010: 19 a1 00 39  11 3f fe 80  00 00 00 00  00 00 cc e7    ...9.?..........
+0020: e6 5a ee ab  f8 62 fe 80  00 00 00 00  00 00 08 51    .Z...b.........Q
+0030: 3a aa 93 86  cb 0b d5 aa  00 35 00 39  84 ea d4 79    :........5.9...y
+0040: 01 00 00 01  00 00 00 00  00 00 0e 64  69 73 70 6c    ...........displ
+0050: 61 79 63 61  74 61 6c 6f  67 02 6d 70  09 6d 69 63    aycatalog.mp.mic
+0060: 72 6f 73 6f  66 74 03 63  6f 6d 00 00  01 00 01*      rosoft.com..... 
+
+
+2026-04-06 12:20:15 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-04-06 12:20:15 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 21 flow
+2026-04-06 12:20:15 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    null
+********************************************************************************
+0000:*d2 5a 65 20  f1 03 cc 47* 40 e2 1c a3  86 dd 60 0d    .Ze ...G@.....`.
+0010: 19 a1 00 39  11 3f fe 80  00 00 00 00  00 00 cc e7    ...9.?..........
+0020: e6 5a ee ab  f8 62 fe 80  00 00 00 00  00 00 08 51    .Z...b.........Q
+0030: 3a aa 93 86  cb 0b d5 aa  00 35 00 39  73 6a e5 f9    :........5.9sj..
+0040: 01 00 00 01  00 00 00 00  00 00 0e 64  69 73 70 6c    ...........displ
+0050: 61 79 63 61  74 61 6c 6f  67 02 6d 70  09 6d 69 63    aycatalog.mp.mic
+0060: 72 6f 73 6f  66 74 03 63  6f 6d 00 00  01 00 01*      rosoft.com..... 
+
+
+2026-04-06 12:20:15 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-04-06 12:20:15 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 23 flow
+2026-04-06 12:20:15 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    null
+********************************************************************************
+0000:*d2 5a 65 20  f1 03 cc 47* 40 e2 1c a3  86 dd 60 0d    .Ze ...G@.....`.
+0010: 19 a1 00 39  11 3f fe 80  00 00 00 00  00 00 cc e7    ...9.?..........
+0020: e6 5a ee ab  f8 62 fe 80  00 00 00 00  00 00 08 51    .Z...b.........Q
+0030: 3a aa 93 86  cb 0b d5 aa  00 35 00 39  94 71 c4 f2    :........5.9.q..
+0040: 01 00 00 01  00 00 00 00  00 00 0e 64  69 73 70 6c    ...........displ
+0050: 61 79 63 61  74 61 6c 6f  67 02 6d 70  09 6d 69 63    aycatalog.mp.mic
+0060: 72 6f 73 6f  66 74 03 63  6f 6d 00 00  01 00 01*      rosoft.com..... 
+
+
+2026-04-06 12:20:15 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    Read All packets on c:\Final\pcap_input\live_capture.pcap
+2026-04-06 12:20:49 INFO  cic.cs.unb.ca.ifm.Cmd    You select: c:/Final/pcap_input
+2026-04-06 12:20:49 INFO  cic.cs.unb.ca.ifm.Cmd    Out folder: c:/Final/flow_output
+2026-04-06 12:20:50 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    null
+********************************************************************************
+0000:*d2 5a 65 20  f1 03 cc 47* 40 e2 1c a3  86 dd 60 0d    .Ze ...G@.....`.
+0010: 19 a1 00 25  11 3f fe 80  00 00 00 00  00 00 cc e7    ...%.?..........
+0020: e6 5a ee ab  f8 62 fe 80  00 00 00 00  00 00 08 51    .Z...b.........Q
+0030: 3a aa 93 86  cb 0b d5 aa  00 35 00 25  ab fe 75 77    :........5.%..uw
+0040: 01 00 00 01  00 00 00 00  00 00 07 65  78 61 6d 70    ...........examp
+0050: 6c 65 03 63  6f 6d 00 00  01 00 01*                   le.com.....     
+
+
+2026-04-06 12:20:50 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-04-06 12:20:50 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 10 flow
+2026-04-06 12:20:50 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    null
+********************************************************************************
+0000:*d2 5a 65 20  f1 03 cc 47* 40 e2 1c a3  86 dd 60 00    .Ze ...G@.....`.
+0010: 00 00 00 20  3a ff fe 80  00 00 00 00  00 00 cc e7    ... :...........
+0020: e6 5a ee ab  f8 62 fe 80  00 00 00 00  00 00 08 51    .Z...b.........Q
+0030: 3a aa 93 86  cb 0b 87 00  74 e7 00 00  00 00 fe 80    :.......t.......
+0040: 00 00 00 00  00 00 08 51  3a aa 93 86  cb 0b 01 01    .......Q:.......
+0050: cc 47 40 e2  1c a3*                                   .G@...          
+
+
+2026-04-06 12:20:50 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    Read All packets on c:\Final\pcap_input\live_capture.pcap
+2026-04-06 12:21:17 INFO  cic.cs.unb.ca.ifm.Cmd    You select: c:/Final/pcap_input
+2026-04-06 12:21:17 INFO  cic.cs.unb.ca.ifm.Cmd    Out folder: c:/Final/flow_output
+2026-04-06 12:21:18 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    null
+********************************************************************************
+0000:*d2 5a 65 20  f1 03 cc 47* 40 e2 1c a3  86 dd 60 0c    .Ze ...G@.....`.
+0010: 90 c7 00 37  11 3f fe 80  00 00 00 00  00 00 cc e7    ...7.?..........
+0020: e6 5a ee ab  f8 62 fe 80  00 00 00 00  00 00 08 51    .Z...b.........Q
+0030: 3a aa 93 86  cb 0b de 1b  00 35 00 37  d3 cd 73 df    :........5.7..s.
+0040: 01 00 00 01  00 00 00 00  00 00 03 76  31 30 06 65    ...........v10.e
+0050: 76 65 6e 74  73 04 64 61  74 61 09 6d  69 63 72 6f    vents.data.micro
+0060: 73 6f 66 74  03 63 6f 6d  00 00 01 00  01*            soft.com.....   
+
+
+2026-04-06 12:21:18 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-04-06 12:21:18 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 6 flow
+2026-04-06 12:21:18 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    null
+********************************************************************************
+0000:*d2 5a 65 20  f1 03 cc 47* 40 e2 1c a3  86 dd 60 00    .Ze ...G@.....`.
+0010: 00 00 00 20  3a ff fe 80  00 00 00 00  00 00 cc e7    ... :...........
+0020: e6 5a ee ab  f8 62 fe 80  00 00 00 00  00 00 08 51    .Z...b.........Q
+0030: 3a aa 93 86  cb 0b 87 00  74 e7 00 00  00 00 fe 80    :.......t.......
+0040: 00 00 00 00  00 00 08 51  3a aa 93 86  cb 0b 01 01    .......Q:.......
+0050: cc 47 40 e2  1c a3*                                   .G@...          
+
+
+2026-04-06 12:21:18 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    Read All packets on c:\Final\pcap_input\live_capture.pcap
+2026-04-06 12:21:54 INFO  cic.cs.unb.ca.ifm.Cmd    You select: c:/Final/pcap_input
+2026-04-06 12:21:54 INFO  cic.cs.unb.ca.ifm.Cmd    Out folder: c:/Final/flow_output
+2026-04-06 12:21:55 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    Read All packets on c:\Final\pcap_input\live_capture.pcap

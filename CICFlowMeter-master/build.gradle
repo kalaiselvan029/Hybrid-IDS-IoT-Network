@@ -1,0 +1,174 @@
+plugins {
+    id 'java'
+    id 'maven-publish'
+    id 'application'
+}
+
+group = 'cic.unb.ca'
+version = '4.0'
+description = "CICFlowMeterV4"
+
+java {
+    sourceCompatibility = JavaVersion.VERSION_1_8
+    targetCompatibility = JavaVersion.VERSION_1_8
+}
+
+repositories {
+    mavenLocal()
+    mavenCentral()
+    maven { url "https://clojars.org/repo" }
+}
+
+dependencies {
+
+    implementation 'org.apache.logging.log4j:log4j-core:2.11.0'
+    implementation 'org.slf4j:slf4j-log4j12:1.7.25'
+
+    implementation files('lib/jnetpcap.jar')
+
+    implementation 'junit:junit:4.12'
+    implementation 'org.apache.commons:commons-lang3:3.6'
+    implementation 'org.apache.commons:commons-math3:3.5'
+    implementation 'commons-io:commons-io:2.5'
+    implementation 'nz.ac.waikato.cms.weka:weka-stable:3.6.14'
+    implementation 'org.jfree:jfreechart:1.5.0'
+    implementation 'com.google.guava:guava:23.6-jre'
+    implementation 'org.apache.tika:tika-core:1.17'
+}
+
+sourceSets {
+    main {
+        java {
+            srcDir 'src'
+            exclude '**/CICFlowMeter.java'
+        }
+    }
+}
+
+task zipSrc(type: Zip) {
+
+    archiveBaseName = "${applicationName}-Source"
+    destinationDirectory = file('build/')
+
+    from('.') {
+        include '**/'
+        exclude '.gradle/','build/','bin/','logs/','*.iml','*.ipr','*.iws','.idea/','out/','data/'
+        into "${applicationName}V${project.version}-Src"
+    }
+}
+
+import org.apache.tools.ant.DirectoryScanner
+
+task zipPro(type: Zip) {
+
+    doFirst {
+        DirectoryScanner.defaultExcludes.each {
+            DirectoryScanner.removeDefaultExclude it
+        }
+    }
+
+    doLast {
+        DirectoryScanner.resetDefaultExcludes()
+    }
+
+    archiveBaseName = "${applicationName}-Full"
+    destinationDirectory = file('build/')
+
+    from('.') {
+        include '**/'
+        exclude '.gradle/','build/','bin/','logs/','*.iml','*.ipr','*.iws','.idea/','out/','data/',".git/"
+        into "${applicationName}V${project.version}"
+    }
+}
+
+task fatJar(type: Jar) {
+
+    manifest {
+        attributes(
+                'Premain-Class': 'swing.common.ObjectSizeFetcher',
+                'Can-Retransform-Classes': true,
+                'Implementation-Title': 'Gradle Jar File Example',
+                'Implementation-Version': project.version,
+                'Main-Class': 'cic.cs.unb.ca.ifm.App'
+        )
+    }
+}
+
+task execute(type: JavaExec) {
+
+    mainClass = "cic.cs.unb.ca.ifm.App"
+    classpath = sourceSets.main.runtimeClasspath
+
+    String osName = System.getProperty('os.name').toLowerCase()
+
+    if (osName.contains('windows')) {
+        jvmArgs '-Djava.library.path=jnetpcap/win/jnetpcap-1.4.r1425'
+    } else {
+        jvmArgs '-Djava.library.path=jnetpcap/linux/jnetpcap-1.4.r1425'
+    }
+}
+
+task exeCMD(type: JavaExec) {
+
+    mainClass = "cic.cs.unb.ca.ifm.Cmd"
+    classpath = sourceSets.main.runtimeClasspath
+
+    String osName = System.getProperty('os.name').toLowerCase()
+
+    if (osName.contains('windows')) {
+        jvmArgs '-Djava.library.path=jnetpcap/win/jnetpcap-1.4.r1425'
+    } else {
+        jvmArgs '-Djava.library.path=jnetpcap/linux/jnetpcap-1.4.r1425'
+    }
+}
+
+task cmdScript(type: CreateStartScripts) {
+
+    mainClass = "cic.cs.unb.ca.ifm.Cmd"
+    applicationName = "cfm"
+    outputDir = new File(project.buildDir, 'scripts')
+
+    classpath = jar.outputs.files + configurations.runtimeClasspath
+
+    defaultJvmOpts = ["-Djava.library.path=../lib/native"]
+}
+
+applicationDistribution.into("bin") {
+    from(cmdScript)
+    fileMode = 0755
+}
+
+application {
+    mainClass = "cic.cs.unb.ca.ifm.App"
+    applicationName = "CICFlowMeter"
+    applicationDefaultJvmArgs = ["-Djava.library.path=../lib/native"]
+}
+
+applicationDistribution.from("jnetpcap/linux/jnetpcap-1.4.r1425") {
+    include "*.so"
+    into('lib/native')
+}
+
+applicationDistribution.from("jnetpcap/win/jnetpcap-1.4.r1425") {
+    include "*.dll"
+    into('lib/native')
+}
+
+applicationDistribution.from('LICENSE.txt') {
+    into('')
+}
+
+applicationDistribution.from('ReadMe.txt') {
+    into('')
+    rename("ReadMe.txt", "README.md")
+}
+
+/* FIX duplicate distTar error */
+
+tasks.withType(Tar) {
+    duplicatesStrategy = DuplicatesStrategy.EXCLUDE
+}
+
+tasks.withType(Zip) {
+    duplicatesStrategy = DuplicatesStrategy.EXCLUDE
+}

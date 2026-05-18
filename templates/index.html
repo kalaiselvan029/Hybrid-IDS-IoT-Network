@@ -1,0 +1,403 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="refresh" content="{{ refresh_seconds }}">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Real-Time IDS Dashboard</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f7fb;
+            margin: 0;
+            padding: 24px;
+            color: #1f2937;
+        }
+
+        .wrap {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .title {
+            margin-bottom: 18px;
+        }
+
+        .title h1 {
+            margin: 0 0 8px 0;
+        }
+
+        .muted {
+            color: #6b7280;
+            font-size: 14px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(5, 1fr);
+            gap: 16px;
+            margin: 20px 0;
+        }
+
+        .card {
+            background: white;
+            border-radius: 14px;
+            padding: 18px;
+            box-shadow: 0 4px 16px rgba(0,0,0,0.08);
+        }
+
+        .metric {
+            font-size: 28px;
+            font-weight: 700;
+            margin-top: 8px;
+        }
+
+        .ok { color: #15803d; }
+        .bad { color: #b91c1c; }
+        .info { color: #1d4ed8; }
+
+        .attack-banner {
+            background: #fee2e2;
+            color: #991b1b;
+            border: 1px solid #fecaca;
+            padding: 12px 16px;
+            border-radius: 12px;
+            font-weight: 700;
+            margin: 14px 0;
+            animation: blink 1s infinite;
+        }
+
+        @keyframes blink {
+            50% { opacity: 0.65; }
+        }
+
+        .status-row {
+            display: flex;
+            gap: 16px;
+            flex-wrap: wrap;
+            margin: 14px 0;
+        }
+
+        .status-box {
+            background: white;
+            padding: 12px 16px;
+            border-radius: 12px;
+            box-shadow: 0 4px 16px rgba(0,0,0,0.08);
+            font-size: 14px;
+        }
+
+        .sound-btn {
+            background: #1d4ed8;
+            color: white;
+            border: none;
+            border-radius: 10px;
+            padding: 10px 16px;
+            font-weight: 700;
+            cursor: pointer;
+            box-shadow: 0 4px 12px rgba(29,78,216,0.25);
+        }
+
+        .sound-btn:hover {
+            background: #1e40af;
+        }
+
+        .section {
+            margin-top: 24px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background: white;
+            border-radius: 14px;
+            overflow: hidden;
+            box-shadow: 0 4px 16px rgba(0,0,0,0.08);
+        }
+
+        th, td {
+            padding: 12px 10px;
+            border-bottom: 1px solid #e5e7eb;
+            font-size: 14px;
+            text-align: left;
+        }
+
+        th {
+            background: #111827;
+            color: white;
+        }
+
+        tr:nth-child(even) {
+            background: #f9fafb;
+        }
+
+        .attack-row {
+            background: #ffe5e5 !important;
+        }
+
+        .empty {
+            background: white;
+            padding: 18px;
+            border-radius: 14px;
+            box-shadow: 0 4px 16px rgba(0,0,0,0.08);
+        }
+
+        .pill {
+            display: inline-block;
+            padding: 4px 10px;
+            border-radius: 999px;
+            font-size: 12px;
+            font-weight: 700;
+        }
+
+        .pill-normal {
+            background: #dcfce7;
+            color: #166534;
+        }
+
+        .pill-attack {
+            background: #fee2e2;
+            color: #991b1b;
+        }
+
+        .overlay {
+            display: none;
+            position: fixed;
+            inset: 0;
+            background: rgba(0,0,0,0.55);
+            z-index: 9998;
+        }
+
+        .popup {
+            display: none;
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            min-width: 320px;
+            max-width: 90%;
+            background: #991b1b;
+            color: white;
+            padding: 22px;
+            border-radius: 16px;
+            z-index: 9999;
+            text-align: center;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.45);
+        }
+
+        .popup button {
+            margin-top: 14px;
+            padding: 10px 18px;
+            border: none;
+            border-radius: 10px;
+            background: white;
+            color: #991b1b;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        @media (max-width: 1100px) {
+            .grid { grid-template-columns: repeat(3, 1fr); }
+        }
+
+        @media (max-width: 700px) {
+            .grid { grid-template-columns: repeat(2, 1fr); }
+        }
+
+        @media (max-width: 560px) {
+            .grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+<div class="wrap">
+    <div class="title">
+        <h1>Real-Time IDS Dashboard</h1>
+        <div class="muted">Auto refresh: {{ refresh_seconds }}s | Last updated: {{ last_updated }}</div>
+    </div>
+
+    {% if has_attack %}
+    <div class="attack-banner">
+        🚨 Attack traffic detected in the latest cycle!
+    </div>
+    {% endif %}
+
+    <div class="status-row">
+        <div class="status-box"><strong>Latest Decision:</strong> {{ latest_prediction }}</div>
+        <div class="status-box"><strong>Last Raw Attack:</strong> {{ last_attack }}</div>
+        <div class="status-box">
+            <button class="sound-btn" onclick="enableSound()">Enable Alert Sound</button>
+        </div>
+    </div>
+
+    <div class="grid">
+        <div class="card">
+            <div>Total Records</div>
+            <div class="metric">{{ total }}</div>
+        </div>
+        <div class="card">
+            <div>Normal</div>
+            <div class="metric ok">{{ normal }}</div>
+        </div>
+        <div class="card">
+            <div>Attack</div>
+            <div class="metric bad">{{ attack }}</div>
+        </div>
+        <div class="card">
+            <div>Last Raw Label</div>
+            <div class="metric info">{{ last_attack }}</div>
+        </div>
+        <div class="card">
+            <div>Latest Decision</div>
+            <div class="metric info">{{ latest_prediction }}</div>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>Recent Predictions</h2>
+        {% if latest %}
+        <table>
+            <thead>
+                <tr>
+                    {% for col in columns %}
+                    <th>{{ col }}</th>
+                    {% endfor %}
+                </tr>
+            </thead>
+            <tbody>
+                {% for row in latest %}
+                {% set value = row.get('Predicted_Label', '') %}
+                {% set lower = value|string|lower %}
+                <tr class="{% if lower != 'normal' %}attack-row{% endif %}">
+                    {% for col in columns %}
+                        {% if col == 'Predicted_Label' %}
+                            <td>
+                                {% if lower == 'normal' %}
+                                    <span class="pill pill-normal">{{ value }}</span>
+                                {% else %}
+                                    <span class="pill pill-attack">{{ value }}</span>
+                                {% endif %}
+                            </td>
+                        {% else %}
+                            <td>{{ row.get(col, '') }}</td>
+                        {% endif %}
+                    {% endfor %}
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+        {% else %}
+        <div class="empty">No prediction rows available yet.</div>
+        {% endif %}
+    </div>
+
+    <div class="section">
+        <h2>Attack Summary</h2>
+        {% if attack_summary %}
+        <table>
+            <thead>
+                <tr>
+                    <th>Attack Type</th>
+                    <th>Count</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for item in attack_summary %}
+                <tr>
+                    <td>{{ item['Attack_Type'] }}</td>
+                    <td>{{ item['Count'] }}</td>
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+        {% else %}
+        <div class="empty">No attack rows detected in the current output.</div>
+        {% endif %}
+    </div>
+</div>
+
+<div id="overlay" class="overlay"></div>
+<div id="popup" class="popup">
+    <h2>🚨 Attack Alert</h2>
+    <p>Attack traffic detected in the latest cycle.</p>
+    <button onclick="closePopup()">OK</button>
+</div>
+
+<script>
+const hasAttack = {{ 'true' if has_attack else 'false' }};
+const attackEventId = "{{ attack_event_id }}";
+let soundEnabled = false;
+
+function enableSound() {
+    try {
+        const ctx = new (window.AudioContext || window.webkitAudioContext)();
+        if (ctx.state === "suspended") {
+            ctx.resume();
+        }
+        soundEnabled = true;
+        localStorage.setItem("sound_enabled", "1");
+        alert("Alert sound enabled");
+    } catch (e) {
+        console.log("Unable to enable sound");
+    }
+}
+
+function playAlertSound() {
+    try {
+        const ctx = new (window.AudioContext || window.webkitAudioContext)();
+
+        function beep(t, f, d, v) {
+            const o = ctx.createOscillator();
+            const g = ctx.createGain();
+
+            o.type = "square";
+            o.frequency.setValueAtTime(f, t);
+            g.gain.setValueAtTime(v, t);
+            g.gain.exponentialRampToValueAtTime(0.001, t + d);
+
+            o.connect(g);
+            g.connect(ctx.destination);
+
+            o.start(t);
+            o.stop(t + d);
+        }
+
+        const n = ctx.currentTime;
+        beep(n, 1200, 0.25, 0.9);
+        beep(n + 0.30, 1000, 0.25, 0.9);
+        beep(n + 0.60, 1400, 0.35, 1.0);
+    } catch (e) {
+        console.log("Audio alert blocked by browser.");
+    }
+}
+
+function showPopup() {
+    document.getElementById("overlay").style.display = "block";
+    document.getElementById("popup").style.display = "block";
+}
+
+function closePopup() {
+    document.getElementById("overlay").style.display = "none";
+    document.getElementById("popup").style.display = "none";
+    localStorage.setItem("closed_attack_event_id", attackEventId);
+}
+
+window.onload = function () {
+    if (localStorage.getItem("sound_enabled") === "1") {
+        soundEnabled = true;
+    }
+
+    const lastClosedEvent = localStorage.getItem("closed_attack_event_id");
+
+    if (hasAttack && attackEventId !== "none") {
+        if (lastClosedEvent !== attackEventId) {
+            showPopup();
+            if (soundEnabled) {
+                setTimeout(playAlertSound, 200);
+            }
+        }
+    } else {
+        localStorage.removeItem("closed_attack_event_id");
+    }
+};
+</script></body>
+</html>

@@ -1,0 +1,585 @@
+2026-03-09 14:07:44 INFO  cic.cs.unb.ca.ifm.Cmd    The pcap file or folder does not exist! -> C:/pcap_input
+2026-03-09 14:15:49 INFO  cic.cs.unb.ca.ifm.Cmd    You select: C:/pcap_input
+2026-03-09 14:15:49 INFO  cic.cs.unb.ca.ifm.Cmd    Out folder: C:/flow_output
+2026-03-09 14:25:35 INFO  cic.cs.unb.ca.ifm.Cmd    You select: C:/pcap_input
+2026-03-09 14:25:35 INFO  cic.cs.unb.ca.ifm.Cmd    Out folder: C:/flow_output
+2026-03-09 14:25:36 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    Invalid [0,48,48) range.
+JMemory: JMemory@205669a97a6class org.jnetpcap.protocol.network.Ip4: size=20 bytes
+JMemory: owner=nio.JMemoryPool$Block.class(size=32768/offset=5558)
+********************************************************************************
+0000:*cc 47 40 e2  1c a3 6e 8a  8b 0d 37 95  08 06 00 01    .G@...n...7.....
+0010: 08 00 06 04  00 01 6e 8a  8b 0d 37 95  0a 43 79 5d    ......n...7..Cy]
+0020: 00 00 00 00  00 00 0a 43  79 f4                       .......Cy.      
+
+
+2026-03-09 14:25:36 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 47 flow
+2026-03-09 14:25:36 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-03-09 14:25:36 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 47 flow
+2026-03-09 14:25:36 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-03-09 14:25:36 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-03-09 14:25:36 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 49 flow
+2026-03-09 14:25:36 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 48 flow
+2026-03-09 14:25:36 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-03-09 14:25:36 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-03-09 14:25:36 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-03-09 14:25:36 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 51 flow
+2026-03-09 14:25:36 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 50 flow
+2026-03-09 14:25:36 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 49 flow
+2026-03-09 14:25:37 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-03-09 14:25:37 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-03-09 14:25:37 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-03-09 14:25:37 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 126 flow
+2026-03-09 14:25:37 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 125 flow
+2026-03-09 14:25:37 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 126 flow
+2026-03-09 14:25:37 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-03-09 14:25:37 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 171 flow
+2026-03-09 14:25:37 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-03-09 14:25:37 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 174 flow
+2026-03-09 14:25:37 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-03-09 14:25:37 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 175 flow
+2026-03-09 14:25:37 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-03-09 14:25:37 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 182 flow
+2026-03-09 14:25:37 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-03-09 14:25:37 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-03-09 14:25:37 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 188 flow
+2026-03-09 14:25:37 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 188 flow
+2026-03-09 14:25:37 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-03-09 14:25:37 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 214 flow
+2026-03-09 14:25:37 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-03-09 14:25:37 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-03-09 14:25:37 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 215 flow
+2026-03-09 14:25:37 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 214 flow
+2026-03-09 14:25:37 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-03-09 14:25:37 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-03-09 14:25:37 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 246 flow
+2026-03-09 14:25:37 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 246 flow
+2026-03-09 14:25:37 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-03-09 14:25:37 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 250 flow
+2026-03-09 14:25:37 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-03-09 14:25:37 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 253 flow
+2026-03-09 14:25:37 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-03-09 14:25:37 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-03-09 14:25:37 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 258 flow
+2026-03-09 14:25:37 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 257 flow
+2026-03-09 14:25:37 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-03-09 14:25:37 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-03-09 14:25:37 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 268 flow
+2026-03-09 14:25:37 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 267 flow
+2026-03-09 14:25:37 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-03-09 14:25:37 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-03-09 14:25:37 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 269 flow
+2026-03-09 14:25:37 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 268 flow
+2026-03-09 14:25:37 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-03-09 14:25:37 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 270 flow
+2026-03-09 14:25:37 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-03-09 14:25:37 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 271 flow
+2026-03-09 14:25:37 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-03-09 14:25:37 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-03-09 14:25:37 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 301 flow
+2026-03-09 14:25:37 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 300 flow
+2026-03-09 14:25:37 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-03-09 14:25:37 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 303 flow
+2026-03-09 14:25:37 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-03-09 14:25:37 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-03-09 14:25:37 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-03-09 14:25:37 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-03-09 14:25:37 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-03-09 14:25:37 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-03-09 14:25:37 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-03-09 14:25:37 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-03-09 14:25:37 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 427 flow
+2026-03-09 14:25:37 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 426 flow
+2026-03-09 14:25:37 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 425 flow
+2026-03-09 14:25:37 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 427 flow
+2026-03-09 14:25:37 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 426 flow
+2026-03-09 14:25:37 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 425 flow
+2026-03-09 14:25:37 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 427 flow
+2026-03-09 14:25:37 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 480 flow
+2026-03-09 14:25:37 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-03-09 14:25:37 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-03-09 14:25:37 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-03-09 14:25:37 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 513 flow
+2026-03-09 14:25:37 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 512 flow
+2026-03-09 14:25:37 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 511 flow
+2026-03-09 14:25:37 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-03-09 14:25:37 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-03-09 14:25:37 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-03-09 14:25:37 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 516 flow
+2026-03-09 14:25:37 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 515 flow
+2026-03-09 14:25:37 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 514 flow
+2026-03-09 14:25:37 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-03-09 14:25:37 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-03-09 14:25:37 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 604 flow
+2026-03-09 14:25:37 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 604 flow
+2026-03-09 14:25:37 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-03-09 14:25:37 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 608 flow
+2026-03-09 14:25:37 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-03-09 14:25:37 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 608 flow
+2026-03-09 14:25:37 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-03-09 14:25:37 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 608 flow
+2026-03-09 14:25:37 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-03-09 14:25:37 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 610 flow
+2026-03-09 14:25:37 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-03-09 14:25:37 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 703 flow
+2026-03-09 14:25:37 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-03-09 14:25:37 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 704 flow
+2026-03-09 14:25:37 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-03-09 14:25:37 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 707 flow
+2026-03-09 14:25:37 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-03-09 14:25:37 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 709 flow
+2026-03-09 14:25:37 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-03-09 14:25:37 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-03-09 14:25:37 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 712 flow
+2026-03-09 14:25:37 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 712 flow
+2026-03-09 14:25:37 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-03-09 14:25:37 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-03-09 14:25:37 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-03-09 14:25:37 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 722 flow
+2026-03-09 14:25:37 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 721 flow
+2026-03-09 14:25:37 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 720 flow
+2026-03-09 14:25:37 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-03-09 14:25:37 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 722 flow
+2026-03-09 14:25:37 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-03-09 14:25:37 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-03-09 14:25:37 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-03-09 14:25:37 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-03-09 14:25:37 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 723 flow
+2026-03-09 14:25:37 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 722 flow
+2026-03-09 14:25:37 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 723 flow
+2026-03-09 14:25:37 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 722 flow
+2026-03-09 14:25:37 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-03-09 14:25:37 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-03-09 14:25:37 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-03-09 14:25:37 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 832 flow
+2026-03-09 14:25:37 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 831 flow
+2026-03-09 14:25:37 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 830 flow
+2026-03-09 14:25:37 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-03-09 14:25:37 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-03-09 14:25:37 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 891 flow
+2026-03-09 14:25:37 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 890 flow
+2026-03-09 14:25:37 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-03-09 14:25:37 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 927 flow
+2026-03-09 14:25:37 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-03-09 14:25:37 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 927 flow
+2026-03-09 14:25:37 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-03-09 14:25:37 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 931 flow
+2026-03-09 14:25:37 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-03-09 14:25:37 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-03-09 14:25:37 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 1043 flow
+2026-03-09 14:25:37 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 1042 flow
+2026-03-09 14:25:37 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-03-09 14:25:37 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 1044 flow
+2026-03-09 14:25:37 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-03-09 14:25:37 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 1080 flow
+2026-03-09 14:25:37 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-03-09 14:25:37 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 1087 flow
+2026-03-09 14:25:37 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagRST current has 1142 flow
+2026-03-09 14:25:37 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagRST current has 1141 flow
+2026-03-09 14:25:37 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    Invalid [0,48,48) range.
+JMemory: JMemory@205680da8faclass org.jnetpcap.protocol.network.Ip4: size=20 bytes
+JMemory: owner=nio.JMemoryPool$Block.class(size=32768/offset=9290)
+********************************************************************************
+0000:*cc 47 40 e2  1c a3 6e 8a  8b 0d 37 95  08 06 00 01    .G@...n...7.....
+0010: 08 00 06 04  00 01 6e 8a  8b 0d 37 95  0a 43 79 5d    ......n...7..Cy]
+0020: 00 00 00 00  00 00 0a 43  79 f4                       .......Cy.      
+
+
+2026-03-09 14:25:37 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-03-09 14:25:37 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 1158 flow
+2026-03-09 14:25:37 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-03-09 14:25:37 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-03-09 14:25:37 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 1159 flow
+2026-03-09 14:25:37 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 1158 flow
+2026-03-09 14:25:37 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    Invalid [0,48,48) range.
+JMemory: JMemory@205684db582class org.jnetpcap.protocol.network.Ip4: size=20 bytes
+JMemory: owner=nio.JMemoryPool$Block.class(size=32768/offset=10450)
+********************************************************************************
+0000:*cc 47 40 e2  1c a3 6e 8a  8b 0d 37 95  08 06 00 01    .G@...n...7.....
+0010: 08 00 06 04  00 01 6e 8a  8b 0d 37 95  0a 43 79 5d    ......n...7..Cy]
+0020: 00 00 00 00  00 00 0a 43  79 f4                       .......Cy.      
+
+
+2026-03-09 14:25:37 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-03-09 14:25:37 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 1293 flow
+2026-03-09 14:25:37 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-03-09 14:25:37 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 1293 flow
+2026-03-09 14:25:37 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-03-09 14:25:37 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 1305 flow
+2026-03-09 14:25:37 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-03-09 14:25:37 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 1306 flow
+2026-03-09 14:25:37 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-03-09 14:25:37 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 1306 flow
+2026-03-09 14:25:37 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-03-09 14:25:37 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 1306 flow
+2026-03-09 14:25:37 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-03-09 14:25:37 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-03-09 14:25:37 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 1308 flow
+2026-03-09 14:25:37 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 1307 flow
+2026-03-09 14:25:37 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-03-09 14:25:37 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 1308 flow
+2026-03-09 14:25:37 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    Read All packets on C:\pcap_input\sample.pcap
+2026-03-09 17:55:41 INFO  cic.cs.unb.ca.ifm.Cmd    You select: C:/IDS/pcap_input
+2026-03-09 17:55:41 INFO  cic.cs.unb.ca.ifm.Cmd    Out folder: C:/IDS/flow_output
+2026-03-09 17:55:42 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    Read All packets on C:\IDS\pcap_input\live_capture.pcap
+2026-03-09 17:55:42 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    The system cannot find the path specified
+2026-03-09 17:55:42 DEBUG swing.common.SwingUtils    C:\IDS\flow_output\live_capture.pcap_Flow.csv (The system cannot find the path specified)
+2026-03-09 18:12:32 INFO  cic.cs.unb.ca.ifm.Cmd    You select: C:/IDS/pcap_input
+2026-03-09 18:12:32 INFO  cic.cs.unb.ca.ifm.Cmd    Out folder: C:/IDS/flow_output
+2026-03-09 18:12:32 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    null
+********************************************************************************
+0000:*33 33 ff e2  09 17 6e 8a  8b 0d 37 95* 86 dd 60 00    33....n...7...`.
+0010: 00 00 00 20  3a ff fe 80  00 00 00 00  00 00 6c 8a    ... :.........l.
+0020: 8b ff fe 0d  37 95 ff 02  00 00 00 00  00 00 00 00    ....7...........
+0030: 00 01 ff e2  09 17 87 00  f2 5f 00 00  00 00 24 09    ........._....$.
+0040: 40 f4 10 39  91 76 d5 ad  90 16 a9 e2  09 17 01 01    @..9.v..........
+0050: 6e 8a 8b 0d  37 95*                                   n...7.          
+
+
+2026-03-09 18:12:32 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    null
+********************************************************************************
+0000:*33 33 ff e2  09 17 6e 8a  8b 0d 37 95* 86 dd 60 00    33....n...7...`.
+0010: 00 00 00 20  3a ff fe 80  00 00 00 00  00 00 6c 8a    ... :.........l.
+0020: 8b ff fe 0d  37 95 ff 02  00 00 00 00  00 00 00 00    ....7...........
+0030: 00 01 ff e2  09 17 87 00  f2 5f 00 00  00 00 24 09    ........._....$.
+0040: 40 f4 10 39  91 76 d5 ad  90 16 a9 e2  09 17 01 01    @..9.v..........
+0050: 6e 8a 8b 0d  37 95*                                   n...7.          
+
+
+2026-03-09 18:12:32 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    null
+********************************************************************************
+0000:*33 33 ff e2  09 17 6e 8a  8b 0d 37 95* 86 dd 60 00    33....n...7...`.
+0010: 00 00 00 20  3a ff fe 80  00 00 00 00  00 00 6c 8a    ... :.........l.
+0020: 8b ff fe 0d  37 95 ff 02  00 00 00 00  00 00 00 00    ....7...........
+0030: 00 01 ff e2  09 17 87 00  f2 5f 00 00  00 00 24 09    ........._....$.
+0040: 40 f4 10 39  91 76 d5 ad  90 16 a9 e2  09 17 01 01    @..9.v..........
+0050: 6e 8a 8b 0d  37 95*                                   n...7.          
+
+
+2026-03-09 18:12:32 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    null
+********************************************************************************
+0000:*33 33 ff e2  09 17 6e 8a  8b 0d 37 95* 86 dd 60 00    33....n...7...`.
+0010: 00 00 00 20  3a ff fe 80  00 00 00 00  00 00 6c 8a    ... :.........l.
+0020: 8b ff fe 0d  37 95 ff 02  00 00 00 00  00 00 00 00    ....7...........
+0030: 00 01 ff e2  09 17 87 00  f2 5f 00 00  00 00 24 09    ........._....$.
+0040: 40 f4 10 39  91 76 d5 ad  90 16 a9 e2  09 17 01 01    @..9.v..........
+0050: 6e 8a 8b 0d  37 95*                                   n...7.          
+
+
+2026-03-09 18:12:32 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-03-09 18:12:32 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-03-09 18:12:32 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-03-09 18:12:32 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 15 flow
+2026-03-09 18:12:32 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 14 flow
+2026-03-09 18:12:32 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 15 flow
+2026-03-09 18:12:32 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    null
+********************************************************************************
+0000:*33 33 ff e2  09 17 6e 8a  8b 0d 37 95* 86 dd 60 00    33....n...7...`.
+0010: 00 00 00 20  3a ff fe 80  00 00 00 00  00 00 6c 8a    ... :.........l.
+0020: 8b ff fe 0d  37 95 ff 02  00 00 00 00  00 00 00 00    ....7...........
+0030: 00 01 ff e2  09 17 87 00  f2 5f 00 00  00 00 24 09    ........._....$.
+0040: 40 f4 10 39  91 76 d5 ad  90 16 a9 e2  09 17 01 01    @..9.v..........
+0050: 6e 8a 8b 0d  37 95*                                   n...7.          
+
+
+2026-03-09 18:12:32 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    null
+********************************************************************************
+0000:*33 33 ff e2  09 17 6e 8a  8b 0d 37 95* 86 dd 60 00    33....n...7...`.
+0010: 00 00 00 20  3a ff fe 80  00 00 00 00  00 00 6c 8a    ... :.........l.
+0020: 8b ff fe 0d  37 95 ff 02  00 00 00 00  00 00 00 00    ....7...........
+0030: 00 01 ff e2  09 17 87 00  f2 5f 00 00  00 00 24 09    ........._....$.
+0040: 40 f4 10 39  91 76 d5 ad  90 16 a9 e2  09 17 01 01    @..9.v..........
+0050: 6e 8a 8b 0d  37 95*                                   n...7.          
+
+
+2026-03-09 18:12:32 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    null
+********************************************************************************
+0000:*33 33 ff e2  09 17 6e 8a  8b 0d 37 95* 86 dd 60 00    33....n...7...`.
+0010: 00 00 00 20  3a ff fe 80  00 00 00 00  00 00 6c 8a    ... :.........l.
+0020: 8b ff fe 0d  37 95 ff 02  00 00 00 00  00 00 00 00    ....7...........
+0030: 00 01 ff e2  09 17 87 00  f2 5f 00 00  00 00 24 09    ........._....$.
+0040: 40 f4 10 39  91 76 d5 ad  90 16 a9 e2  09 17 01 01    @..9.v..........
+0050: 6e 8a 8b 0d  37 95*                                   n...7.          
+
+
+2026-03-09 18:12:32 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    null
+********************************************************************************
+0000:*33 33 ff e2  09 17 6e 8a  8b 0d 37 95* 86 dd 60 00    33....n...7...`.
+0010: 00 00 00 20  3a ff fe 80  00 00 00 00  00 00 6c 8a    ... :.........l.
+0020: 8b ff fe 0d  37 95 ff 02  00 00 00 00  00 00 00 00    ....7...........
+0030: 00 01 ff e2  09 17 87 00  f2 5f 00 00  00 00 24 09    ........._....$.
+0040: 40 f4 10 39  91 76 d5 ad  90 16 a9 e2  09 17 01 01    @..9.v..........
+0050: 6e 8a 8b 0d  37 95*                                   n...7.          
+
+
+2026-03-09 18:12:32 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    null
+********************************************************************************
+0000:*33 33 ff e2  09 17 6e 8a  8b 0d 37 95* 86 dd 60 00    33....n...7...`.
+0010: 00 00 00 20  3a ff fe 80  00 00 00 00  00 00 6c 8a    ... :.........l.
+0020: 8b ff fe 0d  37 95 ff 02  00 00 00 00  00 00 00 00    ....7...........
+0030: 00 01 ff e2  09 17 87 00  f2 5f 00 00  00 00 24 09    ........._....$.
+0040: 40 f4 10 39  91 76 d5 ad  90 16 a9 e2  09 17 01 01    @..9.v..........
+0050: 6e 8a 8b 0d  37 95*                                   n...7.          
+
+
+2026-03-09 18:12:32 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    null
+********************************************************************************
+0000:*33 33 ff e2  09 17 6e 8a  8b 0d 37 95* 86 dd 60 00    33....n...7...`.
+0010: 00 00 00 20  3a ff fe 80  00 00 00 00  00 00 6c 8a    ... :.........l.
+0020: 8b ff fe 0d  37 95 ff 02  00 00 00 00  00 00 00 00    ....7...........
+0030: 00 01 ff e2  09 17 87 00  f2 5f 00 00  00 00 24 09    ........._....$.
+0040: 40 f4 10 39  91 76 d5 ad  90 16 a9 e2  09 17 01 01    @..9.v..........
+0050: 6e 8a 8b 0d  37 95*                                   n...7.          
+
+
+2026-03-09 18:12:32 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    null
+********************************************************************************
+0000:*33 33 ff e2  09 17 6e 8a  8b 0d 37 95* 86 dd 60 00    33....n...7...`.
+0010: 00 00 00 20  3a ff fe 80  00 00 00 00  00 00 6c 8a    ... :.........l.
+0020: 8b ff fe 0d  37 95 ff 02  00 00 00 00  00 00 00 00    ....7...........
+0030: 00 01 ff e2  09 17 87 00  f2 5f 00 00  00 00 24 09    ........._....$.
+0040: 40 f4 10 39  91 76 d5 ad  90 16 a9 e2  09 17 01 01    @..9.v..........
+0050: 6e 8a 8b 0d  37 95*                                   n...7.          
+
+
+2026-03-09 18:12:32 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    Read All packets on C:\IDS\pcap_input\live_capture.pcap
+2026-03-09 18:32:47 INFO  cic.cs.unb.ca.ifm.Cmd    You select: C:/IDS/pcap_input
+2026-03-09 18:32:47 INFO  cic.cs.unb.ca.ifm.Cmd    Out folder: C:/IDS/flow_output
+2026-03-09 18:32:48 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-03-09 18:32:48 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-03-09 18:32:48 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-03-09 18:32:48 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 18 flow
+2026-03-09 18:32:48 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 17 flow
+2026-03-09 18:32:48 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 16 flow
+2026-03-09 18:32:48 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    Invalid [0,48,48) range.
+JMemory: JMemory@21ba63fa6e0class org.jnetpcap.protocol.network.Ip4: size=48 bytes
+JMemory: owner=nio.JMemoryPool$Block.class(size=32768/offset=26192)
+********************************************************************************
+0000:*cc 47 40 e2  1c a3 6e 8a  8b 0d 37 95  08 06 00 01    .G@...n...7.....
+0010: 08 00 06 04  00 01 6e 8a  8b 0d 37 95  0a ea a3 e7    ......n...7.....
+0020: 00 00 00 00  00 00 0a ea  a3 f4                       ..........      
+
+
+2026-03-09 18:32:48 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-03-09 18:32:48 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-03-09 18:32:48 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-03-09 18:32:48 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 74 flow
+2026-03-09 18:32:48 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 73 flow
+2026-03-09 18:32:48 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 72 flow
+2026-03-09 18:32:48 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-03-09 18:32:48 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-03-09 18:32:48 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-03-09 18:32:48 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-03-09 18:32:48 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-03-09 18:32:48 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-03-09 18:32:48 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-03-09 18:32:48 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-03-09 18:32:48 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-03-09 18:32:48 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-03-09 18:32:48 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 114 flow
+2026-03-09 18:32:48 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 113 flow
+2026-03-09 18:32:48 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 112 flow
+2026-03-09 18:32:48 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 111 flow
+2026-03-09 18:32:48 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 115 flow
+2026-03-09 18:32:48 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 114 flow
+2026-03-09 18:32:48 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 113 flow
+2026-03-09 18:32:48 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 112 flow
+2026-03-09 18:32:48 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 111 flow
+2026-03-09 18:32:48 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 116 flow
+2026-03-09 18:32:48 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-03-09 18:32:48 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-03-09 18:32:48 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 117 flow
+2026-03-09 18:32:48 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 117 flow
+2026-03-09 18:32:48 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-03-09 18:32:48 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 150 flow
+2026-03-09 18:32:48 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-03-09 18:32:48 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-03-09 18:32:48 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 152 flow
+2026-03-09 18:32:48 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 151 flow
+2026-03-09 18:32:48 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-03-09 18:32:48 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-03-09 18:32:48 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-03-09 18:32:48 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 230 flow
+2026-03-09 18:32:48 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 229 flow
+2026-03-09 18:32:48 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 230 flow
+2026-03-09 18:32:48 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-03-09 18:32:48 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-03-09 18:32:48 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-03-09 18:32:48 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 332 flow
+2026-03-09 18:32:48 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 331 flow
+2026-03-09 18:32:48 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 330 flow
+2026-03-09 18:32:48 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    Invalid [0,48,48) range.
+JMemory: JMemory@21ba65b31ceclass org.jnetpcap.protocol.network.Ip4: size=56 bytes
+JMemory: owner=nio.JMemoryPool$Block.class(size=32768/offset=12238)
+********************************************************************************
+0000:*cc 47 40 e2  1c a3 6e 8a  8b 0d 37 95  08 06 00 01    .G@...n...7.....
+0010: 08 00 06 04  00 01 6e 8a  8b 0d 37 95  0a ea a3 e7    ......n...7.....
+0020: 00 00 00 00  00 00 0a ea  a3 f4                       ..........      
+
+
+2026-03-09 18:32:48 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagRST current has 701 flow
+2026-03-09 18:32:48 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-03-09 18:32:48 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 737 flow
+2026-03-09 18:32:48 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    null
+********************************************************************************
+0000:*33 33 ff e2  09 17 6e 8a  8b 0d 37 95* 86 dd 60 00    33....n...7...`.
+0010: 00 00 00 20  3a ff fe 80  00 00 00 00  00 00 6c 8a    ... :.........l.
+0020: 8b ff fe 0d  37 95 ff 02  00 00 00 00  00 00 00 00    ....7...........
+0030: 00 01 ff e2  09 17 87 00  f2 5f 00 00  00 00 24 09    ........._....$.
+0040: 40 f4 10 39  91 76 d5 ad  90 16 a9 e2  09 17 01 01    @..9.v..........
+0050: 6e 8a 8b 0d  37 95*                                   n...7.          
+
+
+2026-03-09 18:32:48 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    null
+********************************************************************************
+0000:*33 33 ff e2  09 17 6e 8a  8b 0d 37 95* 86 dd 60 00    33....n...7...`.
+0010: 00 00 00 20  3a ff fe 80  00 00 00 00  00 00 6c 8a    ... :.........l.
+0020: 8b ff fe 0d  37 95 ff 02  00 00 00 00  00 00 00 00    ....7...........
+0030: 00 01 ff e2  09 17 87 00  f2 5f 00 00  00 00 24 09    ........._....$.
+0040: 40 f4 10 39  91 76 d5 ad  90 16 a9 e2  09 17 01 01    @..9.v..........
+0050: 6e 8a 8b 0d  37 95*                                   n...7.          
+
+
+2026-03-09 18:32:48 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-03-09 18:32:48 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-03-09 18:32:48 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-03-09 18:32:48 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 800 flow
+2026-03-09 18:32:48 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 799 flow
+2026-03-09 18:32:48 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 798 flow
+2026-03-09 18:32:48 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    null
+********************************************************************************
+0000:*33 33 ff e2  09 17 6e 8a  8b 0d 37 95* 86 dd 60 00    33....n...7...`.
+0010: 00 00 00 20  3a ff fe 80  00 00 00 00  00 00 6c 8a    ... :.........l.
+0020: 8b ff fe 0d  37 95 ff 02  00 00 00 00  00 00 00 00    ....7...........
+0030: 00 01 ff e2  09 17 87 00  f2 5f 00 00  00 00 24 09    ........._....$.
+0040: 40 f4 10 39  91 76 d5 ad  90 16 a9 e2  09 17 01 01    @..9.v..........
+0050: 6e 8a 8b 0d  37 95*                                   n...7.          
+
+
+2026-03-09 18:32:48 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    null
+********************************************************************************
+0000:*33 33 ff e2  09 17 6e 8a  8b 0d 37 95* 86 dd 60 00    33....n...7...`.
+0010: 00 00 00 20  3a ff fe 80  00 00 00 00  00 00 6c 8a    ... :.........l.
+0020: 8b ff fe 0d  37 95 ff 02  00 00 00 00  00 00 00 00    ....7...........
+0030: 00 01 ff e2  09 17 87 00  f2 5f 00 00  00 00 24 09    ........._....$.
+0040: 40 f4 10 39  91 76 d5 ad  90 16 a9 e2  09 17 01 01    @..9.v..........
+0050: 6e 8a 8b 0d  37 95*                                   n...7.          
+
+
+2026-03-09 18:32:48 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    null
+********************************************************************************
+0000:*33 33 ff e2  09 17 6e 8a  8b 0d 37 95* 86 dd 60 00    33....n...7...`.
+0010: 00 00 00 20  3a ff fe 80  00 00 00 00  00 00 6c 8a    ... :.........l.
+0020: 8b ff fe 0d  37 95 ff 02  00 00 00 00  00 00 00 00    ....7...........
+0030: 00 01 ff e2  09 17 87 00  f2 5f 00 00  00 00 24 09    ........._....$.
+0040: 40 f4 10 39  91 76 d5 ad  90 16 a9 e2  09 17 01 01    @..9.v..........
+0050: 6e 8a 8b 0d  37 95*                                   n...7.          
+
+
+2026-03-09 18:32:48 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    null
+********************************************************************************
+0000:*33 33 ff e2  09 17 6e 8a  8b 0d 37 95* 86 dd 60 00    33....n...7...`.
+0010: 00 00 00 20  3a ff fe 80  00 00 00 00  00 00 6c 8a    ... :.........l.
+0020: 8b ff fe 0d  37 95 ff 02  00 00 00 00  00 00 00 00    ....7...........
+0030: 00 01 ff e2  09 17 87 00  f2 5f 00 00  00 00 24 09    ........._....$.
+0040: 40 f4 10 39  91 76 d5 ad  90 16 a9 e2  09 17 01 01    @..9.v..........
+0050: 6e 8a 8b 0d  37 95*                                   n...7.          
+
+
+2026-03-09 18:32:48 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-03-09 18:32:48 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-03-09 18:32:48 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-03-09 18:32:48 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 818 flow
+2026-03-09 18:32:48 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 817 flow
+2026-03-09 18:32:48 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 816 flow
+2026-03-09 18:32:48 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-03-09 18:32:48 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 825 flow
+2026-03-09 18:32:48 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-03-09 18:32:48 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 825 flow
+2026-03-09 18:32:48 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    null
+********************************************************************************
+0000:*33 33 ff e2  09 17 6e 8a  8b 0d 37 95* 86 dd 60 00    33....n...7...`.
+0010: 00 00 00 20  3a ff fe 80  00 00 00 00  00 00 6c 8a    ... :.........l.
+0020: 8b ff fe 0d  37 95 ff 02  00 00 00 00  00 00 00 00    ....7...........
+0030: 00 01 ff e2  09 17 87 00  f2 5f 00 00  00 00 24 09    ........._....$.
+0040: 40 f4 10 39  91 76 d5 ad  90 16 a9 e2  09 17 01 01    @..9.v..........
+0050: 6e 8a 8b 0d  37 95*                                   n...7.          
+
+
+2026-03-09 18:32:48 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-03-09 18:32:48 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 832 flow
+2026-03-09 18:32:48 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    null
+********************************************************************************
+0000:*33 33 ff e2  09 17 6e 8a  8b 0d 37 95* 86 dd 60 00    33....n...7...`.
+0010: 00 00 00 20  3a ff fe 80  00 00 00 00  00 00 6c 8a    ... :.........l.
+0020: 8b ff fe 0d  37 95 ff 02  00 00 00 00  00 00 00 00    ....7...........
+0030: 00 01 ff e2  09 17 87 00  f2 5f 00 00  00 00 24 09    ........._....$.
+0040: 40 f4 10 39  91 76 d5 ad  90 16 a9 e2  09 17 01 01    @..9.v..........
+0050: 6e 8a 8b 0d  37 95*                                   n...7.          
+
+
+2026-03-09 18:32:48 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    null
+********************************************************************************
+0000:*33 33 ff e2  09 17 6e 8a  8b 0d 37 95* 86 dd 60 00    33....n...7...`.
+0010: 00 00 00 20  3a ff fe 80  00 00 00 00  00 00 6c 8a    ... :.........l.
+0020: 8b ff fe 0d  37 95 ff 02  00 00 00 00  00 00 00 00    ....7...........
+0030: 00 01 ff e2  09 17 87 00  f2 5f 00 00  00 00 24 09    ........._....$.
+0040: 40 f4 10 39  91 76 d5 ad  90 16 a9 e2  09 17 01 01    @..9.v..........
+0050: 6e 8a 8b 0d  37 95*                                   n...7.          
+
+
+2026-03-09 18:32:48 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    null
+********************************************************************************
+0000:*33 33 ff e2  09 17 6e 8a  8b 0d 37 95* 86 dd 60 00    33....n...7...`.
+0010: 00 00 00 20  3a ff fe 80  00 00 00 00  00 00 6c 8a    ... :.........l.
+0020: 8b ff fe 0d  37 95 ff 02  00 00 00 00  00 00 00 00    ....7...........
+0030: 00 01 ff e2  09 17 87 00  f2 5f 00 00  00 00 24 09    ........._....$.
+0040: 40 f4 10 39  91 76 d5 ad  90 16 a9 e2  09 17 01 01    @..9.v..........
+0050: 6e 8a 8b 0d  37 95*                                   n...7.          
+
+
+2026-03-09 18:32:48 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    null
+********************************************************************************
+0000:*33 33 ff e2  09 17 6e 8a  8b 0d 37 95* 86 dd 60 00    33....n...7...`.
+0010: 00 00 00 20  3a ff fe 80  00 00 00 00  00 00 6c 8a    ... :.........l.
+0020: 8b ff fe 0d  37 95 ff 02  00 00 00 00  00 00 00 00    ....7...........
+0030: 00 01 ff e2  09 17 87 00  f2 5f 00 00  00 00 24 09    ........._....$.
+0040: 40 f4 10 39  91 76 d5 ad  90 16 a9 e2  09 17 01 01    @..9.v..........
+0050: 6e 8a 8b 0d  37 95*                                   n...7.          
+
+
+2026-03-09 18:32:48 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    null
+********************************************************************************
+0000:*33 33 ff e2  09 17 6e 8a  8b 0d 37 95* 86 dd 60 00    33....n...7...`.
+0010: 00 00 00 20  3a ff fe 80  00 00 00 00  00 00 6c 8a    ... :.........l.
+0020: 8b ff fe 0d  37 95 ff 02  00 00 00 00  00 00 00 00    ....7...........
+0030: 00 01 ff e2  09 17 87 00  f2 5f 00 00  00 00 24 09    ........._....$.
+0040: 40 f4 10 39  91 76 d5 ad  90 16 a9 e2  09 17 01 01    @..9.v..........
+0050: 6e 8a 8b 0d  37 95*                                   n...7.          
+
+
+2026-03-09 18:32:48 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-03-09 18:32:48 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-03-09 18:32:48 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-03-09 18:32:48 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 940 flow
+2026-03-09 18:32:48 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 940 flow
+2026-03-09 18:32:48 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 939 flow
+2026-03-09 18:32:48 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    Timeout current has 950 flow
+2026-03-09 18:32:48 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-03-09 18:32:48 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-03-09 18:32:48 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-03-09 18:32:48 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 956 flow
+2026-03-09 18:32:48 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 956 flow
+2026-03-09 18:32:48 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 955 flow
+2026-03-09 18:32:48 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-03-09 18:32:48 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-03-09 18:32:48 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-03-09 18:32:48 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 1086 flow
+2026-03-09 18:32:48 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 1085 flow
+2026-03-09 18:32:48 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 1086 flow
+2026-03-09 18:32:48 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-03-09 18:32:48 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-03-09 18:32:48 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 1120 flow
+2026-03-09 18:32:48 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 1119 flow
+2026-03-09 18:32:48 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-03-09 18:32:48 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 1121 flow
+2026-03-09 18:32:48 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    Read All packets on C:\IDS\pcap_input\live_capture.pcap
